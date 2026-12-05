@@ -1,16 +1,11 @@
 {
-  "generado": "2026-12-03T15:19:53-05:00",
-  "fecha_hoy": "2026-12-03",
+  "generado": "2026-12-04T21:07:26-05:00",
+  "fecha_hoy": "2026-12-04",
   "modo": "diario",
   "fuente_dias_cerrados": "sheet_reporte_diario",
   "marcas": {
     "TIENDAS EFE": {
       "por_dia": {
-        "2026-10-04": {
-          "venta_neta": 42224.22,
-          "cr_neto": 0.001657,
-          "ticket_neto": 917.92
-        },
         "2026-10-05": {
           "venta_neta": 69172.18,
           "cr_neto": 0.003108,
@@ -302,19 +297,19 @@
           "ticket_neto": 817.66
         },
         "2026-12-02": {
-          "venta_neta": 61805.03,
-          "cr_neto": 0.003932,
-          "ticket_neto": 630.66
+          "venta_neta": 78359.01,
+          "cr_neto": 0.004414,
+          "ticket_neto": 712.35
+        },
+        "2026-12-03": {
+          "venta_neta": 41874.51,
+          "cr_neto": 0.005263,
+          "ticket_neto": 329.72
         }
       }
     },
     "LA CURACAO": {
       "por_dia": {
-        "2026-10-04": {
-          "venta_neta": 57498.1,
-          "cr_neto": 0.004615,
-          "ticket_neto": 653.39
-        },
         "2026-10-05": {
           "venta_neta": 197905.85,
           "cr_neto": 0.004812,
@@ -606,9 +601,14 @@
           "ticket_neto": 667.43
         },
         "2026-12-02": {
-          "venta_neta": 111122.96,
-          "cr_neto": 0.007241,
-          "ticket_neto": 489.53
+          "venta_neta": 122889.89,
+          "cr_neto": 0.007687,
+          "ticket_neto": 509.92
+        },
+        "2026-12-03": {
+          "venta_neta": 112879.15,
+          "cr_neto": 0.005997,
+          "ticket_neto": 567.23
         }
       }
     }
