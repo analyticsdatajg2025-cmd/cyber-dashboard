@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-08T01:34:08-05:00",
-  "corte": 0,
+  "generado": "2026-12-08T23:21:35-05:00",
+  "corte": 22,
   "attribution": "lastsign",
   "modo": "diario",
   "evento": null,
@@ -11,14 +11,14 @@
       "meta_sesiones_dia": 20813,
       "meta_sesiones_corte": null,
       "real": {
-        "sesiones": 1027,
-        "ingresos": 6839.15,
-        "cr": 0.005,
-        "ticket": 977.02,
-        "compras": 7,
-        "vistos": 1526,
-        "carrito": 99,
-        "comprados": 11
+        "sesiones": 35347,
+        "ingresos": 151858.55,
+        "cr": 0.0062,
+        "ticket": 687.14,
+        "compras": 221,
+        "vistos": 36547,
+        "carrito": 2590,
+        "comprados": 288
       },
       "por_hora": [
         {
@@ -30,134 +30,134 @@
         {
           "h": 1,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 693,
+          "ing_real": 529.0
         },
         {
           "h": 2,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 524,
+          "ing_real": 2999.0
         },
         {
           "h": 3,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 392,
+          "ing_real": 764.15
         },
         {
           "h": 4,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 382,
+          "ing_real": 199.0
         },
         {
           "h": 5,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 497,
+          "ing_real": 249.0
         },
         {
           "h": 6,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 728,
+          "ing_real": 4847.0
         },
         {
           "h": 7,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1092,
+          "ing_real": 803.0
         },
         {
           "h": 8,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1291,
+          "ing_real": 11440.95
         },
         {
           "h": 9,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1755,
+          "ing_real": 10889.0
         },
         {
           "h": 10,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 2094,
+          "ing_real": 24547.7
         },
         {
           "h": 11,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 2111,
+          "ing_real": 6953.9
         },
         {
           "h": 12,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 2197,
+          "ing_real": 9582.15
         },
         {
           "h": 13,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 2068,
+          "ing_real": 10379.15
         },
         {
           "h": 14,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 2141,
+          "ing_real": 6540.05
         },
         {
           "h": 15,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 2106,
+          "ing_real": 9302.9
         },
         {
           "h": 16,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 2026,
+          "ing_real": 6117.9
         },
         {
           "h": 17,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 2093,
+          "ing_real": 10718.6
         },
         {
           "h": 18,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1993,
+          "ing_real": 7439.9
         },
         {
           "h": 19,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 2067,
+          "ing_real": 5010.9
         },
         {
           "h": 20,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 2056,
+          "ing_real": 6164.15
         },
         {
           "h": 21,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 2044,
+          "ing_real": 6912.0
         },
         {
           "h": 22,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1970,
+          "ing_real": 3159.0
         },
         {
           "h": 23,
@@ -169,97 +169,259 @@
       "campanas": [
         {
           "nombre": "CURACAO_google_shopping_marca_tactica_2024_conversiones_top-index",
-          "sesiones": 114,
-          "compras": 2,
-          "ingresos": 3913.0
-        },
-        {
-          "nombre": "CURACAO_google_aon_pmax_low_ticket_2024_conversiones_ecommerce",
-          "sesiones": 174,
-          "compras": 1,
-          "ingresos": 529.0
-        },
-        {
-          "nombre": "CURACAO_google_aon_pmax_laptops_2024_conversiones_ecommerce",
-          "sesiones": 14,
-          "compras": 1,
-          "ingresos": 349.0
-        },
-        {
-          "nombre": "UM_META_LC_SALES_AON_PROSPECTING",
-          "sesiones": 16,
-          "compras": 1,
-          "ingresos": 38.0
-        },
-        {
-          "nombre": "60602368-202612_LC_WORKFLOWS",
-          "sesiones": 1,
-          "compras": 0,
-          "ingresos": 0.0
+          "sesiones": 3620,
+          "compras": 32,
+          "ingresos": 36088.45
         },
         {
           "nombre": "CURACAO_google_aon_pmax_high-ticket_2024_conversiones_ecommerce",
-          "sesiones": 165,
-          "compras": 0,
-          "ingresos": 0.0
+          "sesiones": 3226,
+          "compras": 24,
+          "ingresos": 14746.0
         },
         {
-          "nombre": "CURACAO_google_display_sin_feed_marca_aon_2024_trafico_ecommerce",
+          "nombre": "CURACAO_google_aon_pmax_low_ticket_2024_conversiones_ecommerce",
+          "sesiones": 2343,
+          "compras": 16,
+          "ingresos": 2986.0
+        },
+        {
+          "nombre": "CURACAO_google_pmax_lineablanca_oct_2024_conversiones",
+          "sesiones": 948,
+          "compras": 4,
+          "ingresos": 2328.15
+        },
+        {
+          "nombre": "CURACAO_social-media_facebook_conversiones-AON-Agosto_UM",
+          "sesiones": 576,
+          "compras": 1,
+          "ingresos": 1299.0
+        },
+        {
+          "nombre": "UM_META_LC_SALES_CATALOGO_BOMBAS",
+          "sesiones": 409,
+          "compras": 8,
+          "ingresos": 880.0
+        },
+        {
+          "nombre": "CURACAO_google_aon_pmax_laptops_2024_conversiones_ecommerce",
+          "sesiones": 576,
+          "compras": 3,
+          "ingresos": 733.9
+        },
+        {
+          "nombre": "UM_META_LC_SALES_AON_PROSPECTING",
+          "sesiones": 342,
+          "compras": 9,
+          "ingresos": 470.0
+        },
+        {
+          "nombre": "CURACAO_google_pmax_celulares_marcas_set_2024_conversiones",
+          "sesiones": 870,
+          "compras": 5,
+          "ingresos": 423.0
+        },
+        {
+          "nombre": "CURACAO_google_pmax_video_oct_2024_conversiones",
+          "sesiones": 741,
+          "compras": 1,
+          "ingresos": 129.0
+        },
+        {
+          "nombre": "CURACAO_social-media_facebook_conversiones-TELEFONIA",
           "sesiones": 1,
           "compras": 0,
           "ingresos": 0.0
         },
         {
-          "nombre": "CURACAO_google_pmax_celulares_marcas_set_2024_conversiones",
-          "sesiones": 36,
+          "nombre": "CURACAO_social-media_facebook_conversiones-HOGAR",
+          "sesiones": 1,
           "compras": 0,
           "ingresos": 0.0
         },
         {
-          "nombre": "CURACAO_google_pmax_lineablanca_oct_2024_conversiones",
-          "sesiones": 31,
+          "nombre": "CURACAO_social-media_facebook_conversiones-LINEA-BLANCA",
+          "sesiones": 1,
           "compras": 0,
           "ingresos": 0.0
         },
         {
-          "nombre": "CURACAO_google_pmax_video_oct_2024_conversiones",
-          "sesiones": 10,
+          "nombre": "Facebook Ads (sin catalogar: 120255429982800367)",
+          "sesiones": 1,
           "compras": 0,
           "ingresos": 0.0
         },
         {
-          "nombre": "CURACAO_google_search-LINEA-BLANCA_conversiones",
+          "nombre": "Facebook Ads (sin catalogar: 120255519519700367)",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "Facebook Ads (sin catalogar: 120255666158740367)",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "Facebook Ads (sin catalogar: 120256003559110367)",
+          "sesiones": 2,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "Facebook Ads (sin catalogar: 120258055026630367)",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "21708368-01092025 Western Union",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "57269373-202611_LC_WORKFLOWS",
+          "sesiones": 16,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "60602368-202612_LC_WORKFLOWS",
           "sesiones": 5,
           "compras": 0,
           "ingresos": 0.0
         },
         {
-          "nombre": "CURACAO_social-media_facebook_conversiones-AON-Agosto_UM",
-          "sesiones": 19,
+          "nombre": "CURACAO_google_display_home_2024_trafico_ecommerce",
+          "sesiones": 31,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "CURACAO_google_display_sin_feed_marca_aon_2024_trafico_ecommerce",
+          "sesiones": 5,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "CURACAO_google_search-LINEA-BLANCA_conversiones",
+          "sesiones": 259,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "CURACAO_google_search-brand_aon_2024_conversiones",
+          "sesiones": 16,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "CURACAO_social-media_facebook_03-25_conversiones-DIGITAL",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "CURACAO_social-media_facebook_07-25_conversiones-DIGITAL",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "CURACAO_social-media_facebook_09-25_conversiones-AUDIO",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "CURACAO_social-media_facebook_09-25_conversiones-TELEFONIA",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "CURACAO_social-media_facebook_conversiones-AON-Agosto",
+          "sesiones": 2,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "CURACAO_social-media_facebook_conversiones-AON-Agosto -telefonia",
+          "sesiones": 64,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "CURACAO_social-media_facebook_conversiones-AON-Agosto -telefonia_UM",
+          "sesiones": 22,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "CURACAO_social-media_facebook_conversiones-LINEA-BLANCA",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "CURACAO_social-media_tiktok_SALES_B2S",
+          "sesiones": 5,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "CURACAO_tiktok_2025_sales_VIDEOS_PRODUCTOS",
+          "sesiones": 5,
           "compras": 0,
           "ingresos": 0.0
         },
         {
           "nombre": "CURACAO_tiktok_NAVIDAD_SALES_CREADORES_REVIEWS",
+          "sesiones": 9,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE-CURACAO_social-media_facebook_marca_aon_2024_2_conversiones_ecommerce-hogar",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE-CURACAO_social-media_facebook_marca_tactica_2024_9_conversiones_ecommerce-soft",
           "sesiones": 1,
           "compras": 0,
           "ingresos": 0.0
         },
         {
           "nombre": "LACURACAO-TRAFICO-AON-JUN26",
-          "sesiones": 34,
+          "sesiones": 690,
           "compras": 0,
           "ingresos": 0.0
         },
         {
-          "nombre": "UM_META_LC_SALES_CATALOGO_BOMBAS",
-          "sesiones": 15,
+          "nombre": "PISO_MAYO2024",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "UM_META_LC_SALES_AON_PATROCINIOS",
+          "sesiones": 5,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "UM_META_LC_SALES_NAVIDAD_VIDEOS_CATEGORIAS_2026DEC",
+          "sesiones": 11,
           "compras": 0,
           "ingresos": 0.0
         },
         {
           "nombre": "__CAMPAIGN_NAME__",
-          "sesiones": 1,
+          "sesiones": 9,
           "compras": 0,
           "ingresos": 0.0
         },
@@ -270,954 +432,1209 @@
           "ingresos": 0.0
         },
         {
-          "nombre": "lacuracao_ctv",
+          "nombre": "la-curacao_google_search_aon_2024_01_conversiones_brand ",
           "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "la-curacao_trafico",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "lacuracao_ctv",
+          "sesiones": 45,
           "compras": 0,
           "ingresos": 0.0
         }
       ],
       "top_productos": [
         {
-          "nombre": "Ventilador Industrial Bord 3 Velocidades V2000",
-          "sku": "V2000 BORD",
-          "vistos": 17,
-          "carrito": 5,
-          "comprados": 3,
-          "sesiones": 60,
-          "ingresos": 687.0
+          "nombre": "Ventilador Torre Bord 45W 15830 Negro",
+          "sku": "15830 NE BORD",
+          "vistos": 785,
+          "carrito": 58,
+          "comprados": 17,
+          "sesiones": 1630,
+          "ingresos": 4233.0
+        },
+        {
+          "nombre": "Ventilador Torre Bord 60W con Control Remoto 15718R Negro",
+          "sku": "15718R NE BORD",
+          "vistos": 403,
+          "carrito": 53,
+          "comprados": 16,
+          "sesiones": 1269,
+          "ingresos": 5584.0
+        },
+        {
+          "nombre": "Ventilador de Piso Coldex con Control Remoto CX-FANA2070",
+          "sku": "CX-FANA2070",
+          "vistos": 125,
+          "carrito": 23,
+          "comprados": 13,
+          "sesiones": 1001,
+          "ingresos": 2977.0
+        },
+        {
+          "nombre": "Audífonos In Ear Skullcandy Jib Usb C Black",
+          "sku": "S2JMY-S740",
+          "vistos": 79,
+          "carrito": 18,
+          "comprados": 9,
+          "sesiones": 185,
+          "ingresos": 171.0
         },
         {
           "nombre": "Lente Type-C Marrón",
           "sku": "TYPECBBROWN",
-          "vistos": 11,
-          "carrito": 1,
+          "vistos": 212,
+          "carrito": 43,
+          "comprados": 9,
+          "sesiones": 244,
+          "ingresos": 171.0
+        },
+        {
+          "nombre": "Ventilador Box Bord 12\" 55W 15665 Blanco",
+          "sku": "15665 NE BORD",
+          "vistos": 158,
+          "carrito": 0,
+          "comprados": 8,
+          "sesiones": 1052,
+          "ingresos": 952.0
+        },
+        {
+          "nombre": "Cocina de pie Electrolux 5 Quemadores 76CM FE5LMR",
+          "sku": "FE5LMR",
+          "vistos": 157,
+          "carrito": 14,
+          "comprados": 6,
+          "sesiones": 1050,
+          "ingresos": 5394.0
+        },
+        {
+          "nombre": "Mesa Plegable Merci Hogar 150cm MESAPL150BL",
+          "sku": "MESAPL150BL",
+          "vistos": 121,
+          "carrito": 19,
+          "comprados": 6,
+          "sesiones": 161,
+          "ingresos": 534.0
+        },
+        {
+          "nombre": "Ventilador Bord 16\" 3 en 1 45W 4896 PG Blanco",
+          "sku": "4896 PG NE BORD",
+          "vistos": 292,
+          "carrito": 0,
+          "comprados": 6,
+          "sesiones": 1156,
+          "ingresos": 894.0
+        },
+        {
+          "nombre": "Ventilador Torre Alfano ALT Gris",
+          "sku": "ALT",
+          "vistos": 106,
+          "carrito": 8,
+          "comprados": 6,
+          "sesiones": 1007,
+          "ingresos": 1554.0
+        },
+        {
+          "nombre": "Ventilador box Imaco 30W IVA13 Gris",
+          "sku": "IVA13",
+          "vistos": 92,
+          "carrito": 16,
+          "comprados": 6,
+          "sesiones": 328,
+          "ingresos": 594.0
+        },
+        {
+          "nombre": "Ventilador Coldex 3 en 1 90W con Control Remoto CX-FANM1832",
+          "sku": "CX-FANM1832",
+          "vistos": 112,
+          "carrito": 27,
+          "comprados": 5,
+          "sesiones": 974,
+          "ingresos": 1245.0
+        },
+        {
+          "nombre": "Audífonos True Wireless Skullcandy Smokin Buds Black",
+          "sku": "S2TAW-R740",
+          "vistos": 86,
+          "carrito": 12,
+          "comprados": 4,
+          "sesiones": 224,
+          "ingresos": 236.0
+        },
+        {
+          "nombre": "Celular Motorola 256GB 8GB Edge 70 Fusion 6.8\" Azul",
+          "sku": "EDGE70FUSAZUL",
+          "vistos": 278,
+          "carrito": -1,
+          "comprados": 4,
+          "sesiones": 815,
+          "ingresos": 4796.0
+        },
+        {
+          "nombre": "Kit 5 Cámaras de Seguridad Hikvision Full Hd 1080P mas Disco 2Tb Completo",
+          "sku": "JU-B039-KT05-FH4226MP",
+          "vistos": 2,
+          "carrito": 4,
+          "comprados": 4,
+          "sesiones": 3,
+          "ingresos": 4076.0
+        },
+        {
+          "nombre": "Refrigeradora Electrolux 436LT No Frost Side By Side Inverter ERS432HBWD",
+          "sku": "ERS432HBWD",
+          "vistos": 314,
+          "carrito": 31,
+          "comprados": 4,
+          "sesiones": 1315,
+          "ingresos": 5596.0
+        },
+        {
+          "nombre": "Silla Plegable Bord 50cm blanco",
+          "sku": "SILLAPL50BL",
+          "vistos": 14,
+          "carrito": 49,
+          "comprados": 4,
+          "sesiones": 28,
+          "ingresos": 196.0
+        },
+        {
+          "nombre": "Ventilador Bord 18'' 3 en 1 80W 15752 PG Negro",
+          "sku": "15752 PGNE BORD",
+          "vistos": 150,
+          "carrito": -2,
+          "comprados": 4,
+          "sesiones": 1037,
+          "ingresos": 796.0
+        },
+        {
+          "nombre": "Ventilador Industrial Bord 3 Velocidades V2000",
+          "sku": "V2000 BORD",
+          "vistos": 520,
+          "carrito": 56,
+          "comprados": 4,
+          "sesiones": 1358,
+          "ingresos": 916.0
+        },
+        {
+          "nombre": "Celular Redmi Note 17 Pro 5G 256GB 6GB 6.83\" Azul + Headphones Neo",
+          "sku": "N17PRO5GBLU+BUN",
+          "vistos": 159,
+          "carrito": -1,
+          "comprados": 3,
+          "sesiones": 743,
+          "ingresos": 3897.0
+        },
+        {
+          "nombre": "Celular Redmi Note 17 Pro 5G 256GB 6GB 6.83\" Negro + Headphones Neo",
+          "sku": "N17PRO5GBLK+BUN",
+          "vistos": 106,
+          "carrito": -2,
+          "comprados": 3,
+          "sesiones": 688,
+          "ingresos": 3897.0
+        },
+        {
+          "nombre": "Refrigeradora Electrolux 419LT Side By Side No Frost Inverter Negro",
+          "sku": "ERS45F2P5EB",
+          "vistos": 211,
+          "carrito": 17,
+          "comprados": 3,
+          "sesiones": 1225,
+          "ingresos": 4499.0
+        },
+        {
+          "nombre": "Starlink Kit Estándar V4 Internet de Alta Velocidad Blanco",
+          "sku": "S100019053",
+          "vistos": 27,
+          "carrito": 8,
+          "comprados": 3,
+          "sesiones": 55,
+          "ingresos": 3027.0
+        },
+        {
+          "nombre": "Audífonos True Wireless Skullcandy Smokin Buds Bone",
+          "sku": "S2TAW-S951",
+          "vistos": 12,
+          "carrito": 3,
           "comprados": 2,
-          "sesiones": 10,
+          "sesiones": 140,
+          "ingresos": 118.0
+        },
+        {
+          "nombre": "Celular Samsung Galaxy A57 5G 256GB 8GB 6.7\" Dark Blue",
+          "sku": "SM-A576BDBNLTP",
+          "vistos": 60,
+          "carrito": 0,
+          "comprados": 2,
+          "sesiones": 521,
+          "ingresos": 3398.0
+        },
+        {
+          "nombre": "Cocina Indurama 4 Quemadores 85CM Fontana Gris",
+          "sku": "FONTANA GRIS",
+          "vistos": 47,
+          "carrito": 6,
+          "comprados": 2,
+          "sesiones": 478,
+          "ingresos": 858.0
+        },
+        {
+          "nombre": "Cocina de pie Mabe 4 Hornillas a Gas CMP6010FG1 Silver",
+          "sku": "CMP6010FG1",
+          "vistos": 84,
+          "carrito": 9,
+          "comprados": 2,
+          "sesiones": 1008,
+          "ingresos": 1198.0
+        },
+        {
+          "nombre": "Freidora de aire Coldex 6LT 1500W CX-AF6DIG",
+          "sku": "CX-AF6DIG",
+          "vistos": 43,
+          "carrito": -1,
+          "comprados": 2,
+          "sesiones": 221,
+          "ingresos": 318.0
+        },
+        {
+          "nombre": "Juego de dormitorio Paraíso Nappy 2PLZ + 2 Almohadas + Protector de colchón",
+          "sku": "CAM-135-NAP-N",
+          "vistos": 30,
+          "carrito": 10,
+          "comprados": 2,
+          "sesiones": 78,
+          "ingresos": 1398.0
+        },
+        {
+          "nombre": "Lavadora Mabe 16KG Semiautomática LMD6124PBBB0 Blanco",
+          "sku": "GT-LMD6124PBBB0",
+          "vistos": 14,
+          "carrito": 3,
+          "comprados": 2,
+          "sesiones": 74,
+          "ingresos": 1738.0
+        },
+        {
+          "nombre": "Lente Oahu Carey",
+          "sku": "OAHUBCAREY",
+          "vistos": 56,
+          "carrito": 6,
+          "comprados": 2,
+          "sesiones": 137,
           "ingresos": 38.0
+        },
+        {
+          "nombre": "Refrigeradora Indurama 529LT RI-795Di",
+          "sku": "RI-795DI",
+          "vistos": 99,
+          "carrito": 7,
+          "comprados": 2,
+          "sesiones": 702,
+          "ingresos": 3398.0
+        },
+        {
+          "nombre": "Secadora Remington SILK AC9096 ",
+          "sku": "GTX1000712",
+          "vistos": 7,
+          "carrito": 2,
+          "comprados": 2,
+          "sesiones": 16,
+          "ingresos": 358.0
+        },
+        {
+          "nombre": "Starlink Kit Mini X Wifi 5 Blanco",
+          "sku": "SMX100022526",
+          "vistos": 161,
+          "carrito": 10,
+          "comprados": 2,
+          "sesiones": 165,
+          "ingresos": 698.0
+        },
+        {
+          "nombre": "Ventilador de cuello Bord 2.4W NF-001-B BORD Negro",
+          "sku": "NF-001-B BORD",
+          "vistos": 34,
+          "carrito": 5,
+          "comprados": 2,
+          "sesiones": 970,
+          "ingresos": 98.0
+        },
+        {
+          "nombre": "AUDÍFONOS LENOVO HT38 BLUETOOTH TRUE WIRELESS EARBUDS BLANCO",
+          "sku": "21051001055323MP",
+          "vistos": 1,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 5,
+          "ingresos": 35.9
+        },
+        {
+          "nombre": "Aire Acondicionado LG Artcool AC Inverter 12000 BTU (Cond)",
+          "sku": "VR122H9.USR0_B",
+          "vistos": 50,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 211,
+          "ingresos": 2999.0
+        },
+        {
+          "nombre": "Aire acondicionado Bord 22000BTU Blanco",
+          "sku": "PEINVFS-24UI_B",
+          "vistos": 133,
+          "carrito": 10,
+          "comprados": 1,
+          "sesiones": 2006,
+          "ingresos": 2699.0
+        },
+        {
+          "nombre": "Aspiradora Electrolux 1600 W ASPI Blanca",
+          "sku": "STK24",
+          "vistos": 44,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 41,
+          "ingresos": 99.0
+        },
+        {
+          "nombre": "Audífonos In Ear JBL 16HRS Tune 215BT Negro",
+          "sku": "BGJBLTUNE215BTBK",
+          "vistos": 13,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 55,
+          "ingresos": 119.0
+        },
+        {
+          "nombre": "Audífonos Over Ear Skullcandy Riff Wireless 2 Black",
+          "sku": "S5PRW-P740",
+          "vistos": 31,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 210,
+          "ingresos": 99.0
+        },
+        {
+          "nombre": "Audífonos True Wireless Dime 3 Negro",
+          "sku": "S2DCW-R740",
+          "vistos": 86,
+          "carrito": 15,
+          "comprados": 1,
+          "sesiones": 247,
+          "ingresos": 69.0
+        },
+        {
+          "nombre": "Audífonos True Wireless Lenovo IPX5 XT88 Negro",
+          "sku": "XT88NEGRO",
+          "vistos": 1,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 34,
+          "ingresos": 49.0
+        },
+        {
+          "nombre": "Audífonos True Wireless Skullcandy Smokin Buds Flame",
+          "sku": "S2TAW-T967",
+          "vistos": 10,
+          "carrito": 4,
+          "comprados": 1,
+          "sesiones": 186,
+          "ingresos": 59.0
+        },
+        {
+          "nombre": "Audífonos True Wireless Xiaomi Redmi Buds 6 Active Azul",
+          "sku": "BG941812777558",
+          "vistos": 7,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 15,
+          "ingresos": 59.0
+        },
+        {
+          "nombre": "Audífonos True Wireless Xiaomi Redmi Buds 6 Active Rosado",
+          "sku": "BG6941812777565",
+          "vistos": 9,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 18,
+          "ingresos": 59.0
+        },
+        {
+          "nombre": "Bicicleta Monarette 24\" Spicy Lila",
+          "sku": "57416009111185X",
+          "vistos": 8,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 11,
+          "ingresos": 599.0
+        },
+        {
+          "nombre": "Caja China Mediana Premium Mixta + Platinas Niqueladas",
+          "sku": "CCMEDPREMMIXTA",
+          "vistos": 5,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 46,
+          "ingresos": 459.0
+        },
+        {
+          "nombre": "Cama Forli Aria 1.5PLZ + Almohada",
+          "sku": "FR171085",
+          "vistos": 3,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 7,
+          "ingresos": 399.0
+        },
+        {
+          "nombre": "Cama Paraíso 2 PLZ Europea Royal Prince Chocolate",
+          "sku": "CBXT-ROP135-EU2",
+          "vistos": 1,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 48,
+          "ingresos": 1259.0
+        },
+        {
+          "nombre": "Cama Paraíso Amanecer 2PLZ  + Baúl chico",
+          "sku": "CAM-AMA135-BCH",
+          "vistos": 4,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 31,
+          "ingresos": 509.0
+        },
+        {
+          "nombre": "Campana Extractora Sole 60CM 3 Velocidades Nyx TURE96CO",
+          "sku": "GTX-TURE96CO",
+          "vistos": 19,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 56,
+          "ingresos": 265.0
+        },
+        {
+          "nombre": "Campana extractora Sole  90CM 2M INOX",
+          "sku": "3120TURE17COV3",
+          "vistos": 4,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 22,
+          "ingresos": 499.0
+        },
+        {
+          "nombre": "Celular Redmi Note 17 256GB 6GB 6.99\" Azul + Buds 6 Play Negro",
+          "sku": "NOTE17BLUE+BUND",
+          "vistos": 19,
+          "carrito": -1,
+          "comprados": 1,
+          "sesiones": 616,
+          "ingresos": 899.0
+        },
+        {
+          "nombre": "Celular Xiaomi Redmi 15 256GB 8GB 6.9\" Gris",
+          "sku": "15GRAY",
+          "vistos": 20,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 98,
+          "ingresos": 699.0
+        },
+        {
+          "nombre": "Cocina Bord 20\" 4 Hornillas GL Negro",
+          "sku": "COC20/4-M",
+          "vistos": 20,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 953,
+          "ingresos": 399.0
+        },
+        {
+          "nombre": "Cocina Electrolux 5 hornillas 76 cm Timer Digital F5ECB",
+          "sku": "F5ECB",
+          "vistos": 19,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 249,
+          "ingresos": 1799.0
+        },
+        {
+          "nombre": "Cocina Indurama 5 Hornillas Montecarlo Croma",
+          "sku": "MONTECARLO",
+          "vistos": 8,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 66,
+          "ingresos": 1999.0
+        },
+        {
+          "nombre": "Cocina Indurama 6 Hornillas Cataluña Croma ",
+          "sku": "CATALUNA",
+          "vistos": 19,
+          "carrito": 8,
+          "comprados": 1,
+          "sesiones": 89,
+          "ingresos": 849.0
+        },
+        {
+          "nombre": "Cocina de Piso Mabe a Gas 51CM EMP2000AN0 Negro",
+          "sku": "EMP2000AN0",
+          "vistos": 19,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 951,
+          "ingresos": 499.0
         },
         {
           "nombre": "Cocina de pie Electrolux 5 Quemadores FE5AD",
           "sku": "FE5AD",
-          "vistos": 10,
+          "vistos": 35,
           "carrito": 1,
           "comprados": 1,
-          "sesiones": 18,
+          "sesiones": 498,
           "ingresos": 2500.0
+        },
+        {
+          "nombre": "Cocina de pie Electrolux 60CM 4 Hornillas VaporBake",
+          "sku": "FE4GMR",
+          "vistos": 48,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 977,
+          "ingresos": 639.0
+        },
+        {
+          "nombre": "Cocina empotrable Sole 86CM para GLP o GN Vidrio Templado",
+          "sku": "3120SOLCO033",
+          "vistos": 3,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 33,
+          "ingresos": 899.0
+        },
+        {
+          "nombre": "Colchón El Cisne Cala 1.5PLZ Gris",
+          "sku": "CALAGRIS1.5PL",
+          "vistos": 21,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 28,
+          "ingresos": 219.0
+        },
+        {
+          "nombre": "Colchón El Cisne Cala 2PLZ Gris",
+          "sku": "CALAGRIS2PL",
+          "vistos": 24,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 23,
+          "ingresos": 279.0
+        },
+        {
+          "nombre": "Colchón Paraíso Majestic Black 2PLZ",
+          "sku": "MJC-135-BLKME",
+          "vistos": 7,
+          "carrito": 4,
+          "comprados": 1,
+          "sesiones": 60,
+          "ingresos": 319.0
+        },
+        {
+          "nombre": "Colchón Paraíso Pocket Max 1.5PLZ",
+          "sku": "POCKMAX-105",
+          "vistos": 7,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 4,
+          "ingresos": 469.0
+        },
+        {
+          "nombre": "Colchón Paraíso Royal Prince 2PLZ+ 2 Almohadas",
+          "sku": "ROP-135-OC_N-N",
+          "vistos": 16,
+          "carrito": 6,
+          "comprados": 1,
+          "sesiones": 71,
+          "ingresos": 859.0
+        },
+        {
+          "nombre": "Colchón paraíso Zebra 16 1.5PLZ x 8\"",
+          "sku": "ZEBRA16-100-8RA",
+          "vistos": 4,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 12,
+          "ingresos": 199.0
+        },
+        {
+          "nombre": "Combo Karcher Aspiradora WDL1 + Aspiradora Manual CVL1",
+          "sku": "WDL 1-CVL1",
+          "vistos": 28,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 112,
+          "ingresos": 219.0
+        },
+        {
+          "nombre": "Congeladora Coldex 251LT CH10PLUS Blanco",
+          "sku": "CH10PLUS",
+          "vistos": 38,
+          "carrito": 5,
+          "comprados": 1,
+          "sesiones": 231,
+          "ingresos": 999.0
+        },
+        {
+          "nombre": "Congeladora Coldex 508LT 2 Puertas CH50PLUS Blanco",
+          "sku": "CH50PLUS",
+          "vistos": 60,
+          "carrito": 5,
+          "comprados": 1,
+          "sesiones": 203,
+          "ingresos": 1999.0
+        },
+        {
+          "nombre": "Congeladora FDV 380LT Horizontal Blanco",
+          "sku": "51669FDVCH",
+          "vistos": 15,
+          "carrito": 5,
+          "comprados": 1,
+          "sesiones": 58,
+          "ingresos": 1299.0
+        },
+        {
+          "nombre": "Congeladora Mabe 290 LT CHMHM290PHLB0 Blanco",
+          "sku": "CHMHM290PHLB0",
+          "vistos": 16,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 155,
+          "ingresos": 949.0
+        },
+        {
+          "nombre": "Convertidor a Smart Amazon Fire TV Stick 4K Select",
+          "sku": "B0H72MJKLW",
+          "vistos": 32,
+          "carrito": 4,
+          "comprados": 1,
+          "sesiones": 71,
+          "ingresos": 129.0
+        },
+        {
+          "nombre": "Cámara de Seguridad Tapo C530WS 3K 5MP + Micro SD64GB para exteriores",
+          "sku": "TPC530WS-SD644513MP",
+          "vistos": 3,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 3,
+          "ingresos": 265.0
+        },
+        {
+          "nombre": "Depiladora Epilator Series 2000 BRE227_00 Philips",
+          "sku": "BRE227_005174MP",
+          "vistos": 5,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 2,
+          "ingresos": 154.9
+        },
+        {
+          "nombre": "Deshumedecedor digital 10LT DHE1002 Plata",
+          "sku": "G2100282",
+          "vistos": 8,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 14,
+          "ingresos": 569.0
+        },
+        {
+          "nombre": "EA SPORTS FC 27 PlayStation 5",
+          "sku": "TWVS40013863241MP",
+          "vistos": 5,
+          "carrito": 5,
+          "comprados": 1,
+          "sesiones": 7,
+          "ingresos": 199.0
+        },
+        {
+          "nombre": "Freidora de aire Belessi 4.5LT 2400W",
+          "sku": "BLSE003",
+          "vistos": 2,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 98,
+          "ingresos": 199.0
         },
         {
           "nombre": "Frigobar Electrolux 122LT Efficient ERA12D2P5AB Negro",
           "sku": "ERA12D2P5AB",
-          "vistos": 4,
+          "vistos": 7,
           "carrito": 1,
           "comprados": 1,
-          "sesiones": 12,
+          "sesiones": 67,
           "ingresos": 529.0
         },
         {
           "nombre": "Frigobar Mabe 90LT RMF04LGPB0 Blanco",
           "sku": "RMF04LGPB0",
-          "vistos": 3,
-          "carrito": 1,
+          "vistos": 25,
+          "carrito": 4,
           "comprados": 1,
-          "sesiones": 8,
+          "sesiones": 105,
           "ingresos": 389.0
         },
         {
-          "nombre": "Refrigeradora LG Multi Air Flow 215LT VT22BPY Plateada",
-          "sku": "VT22BPY",
-          "vistos": 7,
+          "nombre": "Hervidor Eléctrico Coldex 1.7LT",
+          "sku": "CX-HV1.7P",
+          "vistos": 10,
           "carrito": 1,
           "comprados": 1,
           "sesiones": 40,
+          "ingresos": 49.0
+        },
+        {
+          "nombre": "Hervidor Thomas 1.8LT 2200W TH-4343N",
+          "sku": "TH-4343N",
+          "vistos": 4,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 32,
+          "ingresos": 59.0
+        },
+        {
+          "nombre": "Hippo KS01-PLUS Parlante Bluetooth Karaoke 5W con 2 Micrófonos y Batería Recargable",
+          "sku": "AM8609548609545769MP",
+          "vistos": 1,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 5,
+          "ingresos": 209.0
+        },
+        {
+          "nombre": "Horno Microondas Cheff Samsung con Dorador 32LT MG32DG4524ATPE",
+          "sku": "MG32DG4524ATPE",
+          "vistos": 4,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 22,
+          "ingresos": 519.0
+        },
+        {
+          "nombre": "Horno microondas 28L Espejado con grill",
+          "sku": "BO128E-M",
+          "vistos": 11,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 81,
+          "ingresos": 299.0
+        },
+        {
+          "nombre": "Horno microondas Bord 23LT BO123DME Plateado",
+          "sku": "BO123DME",
+          "vistos": 16,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 40,
+          "ingresos": 99.0
+        },
+        {
+          "nombre": "Juego de Sala 3-2 Forli Lineal Sofia Tabaco",
+          "sku": "FR163705",
+          "vistos": 4,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 10,
+          "ingresos": 1369.0
+        },
+        {
+          "nombre": "Juego de Sala 3-2-1 Forli Montiano Marrón",
+          "sku": "FR151674",
+          "vistos": 48,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 81,
+          "ingresos": 1959.0
+        },
+        {
+          "nombre": "Juego de ollas Bord Agatha 8PZS",
+          "sku": "SETOLLASGA8",
+          "vistos": 9,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 48,
+          "ingresos": 89.0
+        },
+        {
+          "nombre": "Juego de ollas Facusa Minerva 10PZS Acero inoxidable ",
+          "sku": "OLLASMINERVA",
+          "vistos": 25,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 73,
+          "ingresos": 249.0
+        },
+        {
+          "nombre": "Laptop HP OmniBook 3 16\" Windows 11 Home Single Language Intel Core 5 8 GB 512 GB 16-bu0052la",
+          "sku": "16-BU0052LA",
+          "vistos": 16,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 461,
+          "ingresos": 2804.0
+        },
+        {
+          "nombre": "Laptop Lenovo IA Ideapad Slim 3i Intel Core 5 8GB RAM 512GB SSD 15.3\"",
+          "sku": "83RR00R7LM",
+          "vistos": 91,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 568,
+          "ingresos": 2299.0
+        },
+        {
+          "nombre": "Lavadora Electrolux 13KG EWIW13F2USVG",
+          "sku": "EWIW13F2USVG",
+          "vistos": 49,
+          "carrito": 10,
+          "comprados": 1,
+          "sesiones": 310,
+          "ingresos": 699.0
+        },
+        {
+          "nombre": "Lavadora Inverter Electrolux 15KG EWIP15F2XSWB Negro",
+          "sku": "PS20400090",
+          "vistos": 4,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 57,
+          "ingresos": 1169.0
+        },
+        {
+          "nombre": "Lavadora LG 19KG TurboDrum WT19BVTB Negro Claro",
+          "sku": "WT19BVTB",
+          "vistos": 33,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 256,
+          "ingresos": 1399.0
+        },
+        {
+          "nombre": "Lavadora LG Inteligencia Artificial 15KG WT15OBTX Negro Onyx",
+          "sku": "WT15OBTX",
+          "vistos": 15,
+          "carrito": 4,
+          "comprados": 1,
+          "sesiones": 260,
+          "ingresos": 1499.0
+        },
+        {
+          "nombre": "Lavadora Mabe 10KG Aqua Care Automática Diamond LMAP0120WDGBB0 Gray",
+          "sku": "LMAP0120WDGBB0",
+          "vistos": 17,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 737,
+          "ingresos": 699.0
+        },
+        {
+          "nombre": "Lavadora Mabe 16KG Propela Automática LMA6120WDGBB0 Diamond Gray",
+          "sku": "LMA6120WDGBB0",
+          "vistos": 12,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 80,
           "ingresos": 1099.0
         },
         {
-          "nombre": "Starlink Kit Mini X Wifi 5 Blanco",
-          "sku": "SMX100022526",
-          "vistos": 5,
+          "nombre": "Refrigeradora Samsung 394LT Top Freezer Ice Maker con dispensador RT42DG6770B1PE Negro",
+          "sku": "RT42DG6770B1PE",
+          "vistos": 10,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 201,
+          "ingresos": 2599.0
+        },
+        {
+          "nombre": "Parlante JBL Partybox 330 Blanco",
+          "sku": "JBLPB330WHTAM",
+          "vistos": 2,
           "carrito": 1,
           "comprados": 1,
-          "sesiones": 4,
-          "ingresos": 349.0
+          "sesiones": 262,
+          "ingresos": 2099.0
+        },
+        {
+          "nombre": "TV LG 75\" NANO 4K UHD Smart 75NU830BPSA",
+          "sku": "75NU830BPSA",
+          "vistos": 77,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 690,
+          "ingresos": 1999.0
+        },
+        {
+          "nombre": "Refrigeradora Indurama 466LT 200W RI-529DI",
+          "sku": "RI-529DI",
+          "vistos": 22,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 220,
+          "ingresos": 1799.0
+        },
+        {
+          "nombre": "Visicooler Electrolux 365L ERG36A5P6AB Negro",
+          "sku": "ERG36A5P6AB",
+          "vistos": 9,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 77,
+          "ingresos": 1799.0
+        },
+        {
+          "nombre": "Refrigeradora Samsung 384LT Top Mount Freezer Black C/Disp.",
+          "sku": "RT38DG6730B1PE",
+          "vistos": 73,
+          "carrito": 9,
+          "comprados": 1,
+          "sesiones": 229,
+          "ingresos": 1749.0
+        },
+        {
+          "nombre": "TV LG 65\" LG NANO 4K UHD AI NU80 Smart TV 2026",
+          "sku": "65NU800BPSB",
+          "vistos": 32,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 667,
+          "ingresos": 1699.0
         },
         {
           "nombre": "Vitrina Exhibidora Bord 309LT EX309-M",
           "sku": "EX309-M",
-          "vistos": 1,
+          "vistos": 29,
           "carrito": 1,
           "comprados": 1,
-          "sesiones": 6,
+          "sesiones": 207,
           "ingresos": 1699.0
         },
         {
-          "nombre": " PRE-VENTA IPHONE 18 PRO MAX 1TB BLACK - ESIM",
-          "sku": "18PROMAX1TBBLACK5903MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
+          "nombre": "Parlante inalámbrico JBL Bluetooth Boombox 4 Squad",
+          "sku": "JBLBOOMBOX4SQUA",
+          "vistos": 39,
+          "carrito": 4,
+          "comprados": 1,
+          "sesiones": 177,
+          "ingresos": 1599.0
         },
         {
-          "nombre": " PRE-VENTA IPHONE 18 PRO MAX 1TB BURGUNDY - ESIM",
-          "sku": "18PROMAX1TBBURGUNDY5903MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 3,
-          "ingresos": 0.0
+          "nombre": "Refrigeradora Mabe 382LT No Frost RMP415GPG Grafito",
+          "sku": "RMP415GPG",
+          "vistos": 30,
+          "carrito": 4,
+          "comprados": 1,
+          "sesiones": 134,
+          "ingresos": 1499.0
         },
         {
-          "nombre": " PRE-VENTA IPHONE 18 PRO MAX 1TB GLACIER - ESIM",
-          "sku": "18PROMAX1TBGLACIER5903MP",
-          "vistos": 0,
+          "nombre": "TV LG 58\" Nanocell 4K UHD IA Smart TV 58NU850BPSD",
+          "sku": "58NU850BPSD",
+          "vistos": 30,
           "carrito": 0,
-          "comprados": 0,
-          "sesiones": 3,
-          "ingresos": 0.0
+          "comprados": 1,
+          "sesiones": 660,
+          "ingresos": 1499.0
         },
         {
-          "nombre": " PRE-VENTA IPHONE 18 PRO MAX 2TB BLACK - ESIM",
-          "sku": "18PROMAX2TBBLACK5903MP",
-          "vistos": 0,
+          "nombre": "TV Samsung 55\" UHD Ultra HD Smart UN55U8000HGXPE",
+          "sku": "UN55U8000HGXPE",
+          "vistos": 23,
           "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
+          "comprados": 1,
+          "sesiones": 683,
+          "ingresos": 1399.0
         },
         {
-          "nombre": " PRE-VENTA IPHONE 18 PRO MAX 2TB GLACIER - ESIM",
-          "sku": "18PROMAX2TBGLACIER5903MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 3,
-          "ingresos": 0.0
+          "nombre": "TV Hisense 65\" Hi-QLED 4K UHD Smart TV 65QD5SV",
+          "sku": "65QD5SV/PE",
+          "vistos": 31,
+          "carrito": -1,
+          "comprados": 1,
+          "sesiones": 72,
+          "ingresos": 1199.0
         },
         {
-          "nombre": "1 Aloe vera 99%  + 1 Crema depiladora Lampiña",
-          "sku": "COD4524137MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Refrigeradora Electrolux Bottom Freezer 237LT Inverter con Frío Directo Negro",
+          "sku": "ERB25A2P5AB",
+          "vistos": 67,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 1121,
+          "ingresos": 1099.0
         },
         {
-          "nombre": "1 Aloe vera 99% - Gel Calmante 260ml + 1 Dr Rashel Depilador 100gr",
-          "sku": "COD4534137MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Refrigeradora LG Multi Air Flow 215LT VT22BPY Plateada",
+          "sku": "VT22BPY",
+          "vistos": 42,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 1117,
+          "ingresos": 1099.0
         },
         {
-          "nombre": "2 Aloe Vera 99% - Gel Calmante 260ml",
-          "sku": "COD446_14137MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Parlante JBL Bluetooth PartyBox On the Go Essential",
+          "sku": "JBLPBOTGESBR",
+          "vistos": 25,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 304,
+          "ingresos": 999.0
         },
         {
-          "nombre": "2 Gel Calmante Rosa Natural 99% - Fruit of the Wokali 300ml",
-          "sku": "COD739_24137MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Refrigeradora Indurama 246LT 130W RI-389DI",
+          "sku": "RI-389DI",
+          "vistos": 71,
+          "carrito": 9,
+          "comprados": 1,
+          "sesiones": 673,
+          "ingresos": 999.0
         },
         {
-          "nombre": "2 Gel Calmante Áloe Vera Natural 92% - Fruit of the Wokali 300ml",
-          "sku": "COD740_24137MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Lavadora Mabe 16KG Semiautomática LMD6124PBBB0 Blanco",
+          "sku": "DM-LMD6124PBBB0",
+          "vistos": 3,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 90,
+          "ingresos": 869.0
         },
         {
-          "nombre": "2 Gel de Caracol regenerador de piel - Snail 99% 300ml",
-          "sku": "COD730_24137MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Licuadora Oster 2LT Xpert Control de Textura BLST3B-RPG",
+          "sku": "GTX1001013",
+          "vistos": 6,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 22,
+          "ingresos": 679.0
         },
         {
-          "nombre": "2 Grip Joystick Nintendo Switch Diseño Aleatorio",
-          "sku": "ACCNIN8070",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Parlante JBL Charge 6 Negro",
+          "sku": "JBLCHAR6NEFG",
+          "vistos": 7,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 53,
+          "ingresos": 669.0
         },
         {
-          "nombre": "2 Guantes para dedo gamer antisudor Celular Tablet ",
-          "sku": "ACCCEL8087",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Refrigeradora Bord 202LT Frost RE207FS-M Silver",
+          "sku": "RE207FS-M",
+          "vistos": 154,
+          "carrito": 4,
+          "comprados": 1,
+          "sesiones": 350,
+          "ingresos": 649.0
         },
         {
-          "nombre": "2 Radios Comunicadores Portátiles para Seguridad y Vigilancia Lantun FR-22A Hasta 3 Km con Batería Recargable",
-          "sku": "FR-22A-015414MP",
-          "vistos": 0,
+          "nombre": "TV LG 32\" HD Smart TV 32LB650BPSA",
+          "sku": "GTX-32LR650BPSA",
+          "vistos": 18,
           "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "comprados": 1,
+          "sesiones": 118,
+          "ingresos": 605.0
         },
         {
-          "nombre": "2 UNID CIRCUITO CON TORRE",
-          "sku": "JU31_25489MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Soundbar JBL Cinema SB180 200W HDMI ARC",
+          "sku": "JBLSB180BLKBR2",
+          "vistos": 27,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 144,
+          "ingresos": 599.0
         },
         {
-          "nombre": "3 Gel Calmante Rosa Natural 99% - Fruit of the Wokali 300ml",
-          "sku": "COD739_34137MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Torre de sonido Samsung MX-T40",
+          "sku": "MX-T40/PE",
+          "vistos": 17,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 62,
+          "ingresos": 599.0
         },
         {
-          "nombre": "3 Gel Calmante Áloe Vera Natural 92% - Fruit of the Wokali 300ml",
-          "sku": "COD740_34137MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "3 Gel de Caracol regenerador de piel - Snail 99% 300ml",
-          "sku": "COD730_34137MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "3 IN 1 GAMING COMBO",
-          "sku": "GNB-01G-YA",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "3 UNID ROMPECABEZA Y TORRE X3",
-          "sku": "JU65_35489MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "345 Relief Cream Mist 60Ml",
-          "sku": "DEALTHEA95261MP",
-          "vistos": 2,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "????️ Ventilador de Pedestal con Control Remoto – Silencioso y Potente",
-          "sku": "LOR3005234LS1758MP",
+          "nombre": "Pack Micrófonos JBL Wireless Microphone Negro",
+          "sku": "JBLPBWIRELESSMI",
           "vistos": 1,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ADAPTADOR 20 W USB C",
-          "sku": "20WUSBC5903MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ADAPTADOR 40 W USB C",
-          "sku": "40WUSBC5903MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AFEITADOR PORTÁTIL KEMEI KM 3382 BLANCO",
-          "sku": "PMP20000301413-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AIRE ACONDICIONADO - ARCTIC AIR ultra",
-          "sku": "MAY1035267MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 3,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AIRE ACONDICIONADO LINSHOP PERÚ MINI",
-          "sku": "PMP20000287192-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 124,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AIRE ACONDICIONADO POR CONDUCTOS LINSHOP PERÚ Y PURIFICADOR PORTÁTI",
-          "sku": "PMP20000164837-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 124,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AIRPODS MAX 2 ORIGINAL - BLACK",
-          "sku": "17822455410035970MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AKASO CAMARA DEPORTIVA V50 Elite 4K60fps CON ACCESORIOS",
-          "sku": "22044107-74546MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ANKER MagGo Power Bank 10,000mAh - Negro",
-          "sku": "A1654H113940MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ANKER MagGo Power Bank 10,000mAh 35W Compatible con Apple Watch - Negro",
-          "sku": "A1657H113940MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ANKER Power Bank 20,000mAh 30W con Cable USB-C Integrado - Blanco",
-          "sku": "A1689H213940MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ANKER Zolo Power Bank 20,000mAh 22.5W con Cable USB-C Integrado - Blanco",
-          "sku": "A110EH213940MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ANTENA LINSHOP PERÚ TV MASTER FULL HD",
-          "sku": "PMP20000415229-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE EARPODS CONECTOR USB-LIGHTNING",
-          "sku": "203601765788MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE IPAD AIR 11 CHIP M3 256GB WIFI - PURPLE",
-          "sku": "IPAM3256034263MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 4,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE IPHONE 15 128GB - VERDE",
-          "sku": "74646835382MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE IPHONE 16 128GB - AZUL",
-          "sku": "17946515382MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE IPHONE 16 128GB - NEGRO",
-          "sku": "17849235382MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE IPHONE 16 128GB - ROSA",
-          "sku": "17940585382MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE IPHONE 16 128GB CHIP FISICO - NEGRO",
-          "sku": "1794651KSLOP5206MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE IPHONE 16 128GB CHIP FISICO - VERDE",
-          "sku": "179465198KSJ5206MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE MACBOOK NEO 13\" A18 PRO 8GB RAM 256GB SSD LIQUID RETINA BLUSH",
-          "sku": "MHFH4E/A5047MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE MACBOOK NEO 13\" A18 PRO 8GB RAM 256GB SSD LIQUID RETINA INDIGO",
-          "sku": "MHFF4E/A5047MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ARABIYAT PRESTIGE RAMAD ORIENTAL EAU DE PARFUM 100 ML",
-          "sku": "88801474550494918MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ARMAF CLUB DE NUIT INTENSE LIMITED EDITION FOR MEN WITH CUFF LINKS PARFUM 105ML",
-          "sku": "98647499163524918MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ARO LED ESPEJO Y SOPORTE CELULAR",
-          "sku": "PMP20000287300-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ASPIRADORA 3 EN 1",
-          "sku": "PMP20000176133-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ASPIRADORA LINSHOP PERÚ MINI 3 EN 1",
-          "sku": "PMP20000363492-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ASPIRADORA LINSHOP PERÚ ROBOT SMART INTELIGENTE",
-          "sku": "PMP20000341318-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ASPIRADORA PARA PIOJOS",
-          "sku": "PMP20000219930-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ASPIRADORA PORTATIL",
-          "sku": "PMP20001176627-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ASPIRADORA PORTÁTIL INALÁMBRICA A BATERIA - PMP20001287322-1",
-          "sku": "PMP20001287322-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ASPIRADORA PORTÁTIL INALÁMBRICA A BATERIA - PMP20001287322-2",
-          "sku": "PMP20001287322-25830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ASPIRADORA PORTÁTIL MULTIFUNCIONAL",
-          "sku": "PMP20001274559-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIF SONY WI C100 WH",
-          "sku": "WI-C100-WZ",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONO CABLE CONECTOR TIPO C BASICO",
-          "sku": "2024812-24546MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONO GAMER TRUE WIRELESS XT92 BLACK",
-          "sku": "XT92BLACK",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONOS APPLE EARPODS 3.5 MM",
-          "sku": "6589690095788MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONOS DISNEY PRINCESA 3.5MM",
-          "sku": "555880205788MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONOS EARPHONES KNOB",
-          "sku": "YEP1696M5133MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONOS EARPHONES LEX",
-          "sku": "YEP32M5133MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 3,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONOS HY60 BLUETOOTH TRUE WIRELESS STEREO",
-          "sku": "PS146390455463MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONOS JBL BTH T520-BK",
-          "sku": "JBLT520BTBLK-ST",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONOS JBL T110 JBLT110-BK",
-          "sku": "JBLT110BLKAM-ST",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONOS PHILIPS TAUH202BK NEGRO",
-          "sku": "6589690075788MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONOS REDMI BUDS ESSENTIAL NEGRO",
-          "sku": "6589689785788MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONOS STARWARS 3.5MM",
-          "sku": "541899675788MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONOS SUPERBUDS 20 WIRELESS 5.4",
-          "sku": "PS967978585463MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDÍFONOS LENOVO HT38 BLUETOOTH TRUE WIRELESS EARBUDS BLANCO",
-          "sku": "21051001055323MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Acer Soporte de Monitor Ajustable 17\"-34\" – Brazo Ergonómico con Resorte de Gas, Montaje VESA 75x75/100x100, Rotación 360°, Abrazadera en C y Base de Ojal",
-          "sku": "ACER-BRAZOMECANICOVESA5840MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Acondicionador Fructis Hair Food Manteca De Cacao 300ml",
-          "sku": "MB16875839MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Acoplador RJ45 Hembra a Hembra 1000Mbps Cat 5 6 7 Extensor- 2 Unidades",
-          "sku": "69570125891MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Acoplador RJ45 Hembra a Hembra 1000Mbps Cat 5 6 7 Extensor- 6 Unidades",
-          "sku": "69570105891MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Activador de Color Premium - Protección de Zapatillas",
-          "sku": "PCLACP4710MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptad Db9 Hembra 9 Pines /serial Genérico RS232 Gris",
-          "sku": "S2190",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador 2 en 1 Ugreen Bluetooth 5.0 ",
-          "sku": "S1426",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador 2 en 1 Ugreen Mini Micro HDMI",
-          "sku": "S1421",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador AV y S-Video a HDMI convertidor audio",
-          "sku": "S0684",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Acoplador RJ45 Hembra a Hembra 1000 Mbps Cat 5 6 7 Extensor",
-          "sku": "69570135891MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Cabletime DisplayPort a HDMI 4K CP21B Negro",
-          "sku": "S2276",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Cabletime Mini DisplayPort a HDMI 4K CP26A Gris",
-          "sku": "S2268",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Cabletime USB-C a DisplayPort 1.4 8K CP16A Gris",
-          "sku": "S2266",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Cabletime USB-C a HDMI 2.1 8K 60Hz CP15A Gris",
-          "sku": "S2270",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Cabletime USB-C a red Ethernet RJ45 2.5G CB57G Gris",
-          "sku": "S2264",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Conversor Convertidor Hdmi A Rca Video Pal / Ntsc",
-          "sku": "HDMITORCACABLEUSB3644MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Convertidor DVI Macho 24+1 a VGA Hembra Blanco",
-          "sku": "ADA_006",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 4,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Convertidor Digital Audio Óptico A Rca",
-          "sku": "ADA_0184254MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Convertidor HDMI a RCA C/audio FHD 1080p Blanco",
-          "sku": "ADA_009",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Convertidor HDMI a VGA con Audio FHD 1080p Blanco",
-          "sku": "ADA_010",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Convertidor Hdmi A Rca C/audio Fullhd 1080p",
-          "sku": "ADA_0094254MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 36,
+          "ingresos": 499.0
+        },
+        {
+          "nombre": "Licuadora Taurus 1600W Elite Professional",
+          "sku": "PE9120890A",
+          "vistos": 8,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 81,
+          "ingresos": 319.0
+        },
+        {
+          "nombre": "Microondas Oster 20LT 700W POGKCWG20040 Negro",
+          "sku": "POGKCWG20040",
+          "vistos": 4,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 77,
+          "ingresos": 289.0
         }
       ],
       "busquedas": [
         {
-          "termino": "coche bebe",
-          "busquedas": 6
+          "termino": "celular samsung galaxy s25 ultra 512gb 12gb 6.9",
+          "busquedas": 187
         },
         {
-          "termino": "nevera",
-          "busquedas": 6
+          "termino": "ventilador torre",
+          "busquedas": 116
         },
         {
-          "termino": "hp intel core ultra 7",
-          "busquedas": 5
+          "termino": "laptop gamer",
+          "busquedas": 43
         },
         {
-          "termino": "celular doble chip",
-          "busquedas": 4
+          "termino": "enfriador de aire",
+          "busquedas": 33
         },
         {
-          "termino": "colchon paraiso 2 plazas",
-          "busquedas": 4
+          "termino": "aire acondicionado inverter",
+          "busquedas": 28
         },
         {
-          "termino": "torre",
-          "busquedas": 4
+          "termino": "ventilador imaco",
+          "busquedas": 25
         },
         {
-          "termino": "acondicionado",
-          "busquedas": 3
+          "termino": "reloj inteligentes",
+          "busquedas": 21
         },
         {
-          "termino": "air acondicionado",
-          "busquedas": 3
+          "termino": "lentes",
+          "busquedas": 20
         },
         {
-          "termino": "cama de dos plazas",
-          "busquedas": 3
+          "termino": "redmi note 15",
+          "busquedas": 19
         },
         {
-          "termino": "dispensador",
-          "busquedas": 3
+          "termino": "televisor de 65\" lg65qned",
+          "busquedas": 19
         }
       ]
     },
@@ -1225,153 +1642,153 @@
       "meta_sesiones_dia": 16518,
       "meta_sesiones_corte": null,
       "real": {
-        "sesiones": 870,
-        "ingresos": 1148.65,
-        "cr": 0.0055,
-        "ticket": 191.44,
-        "compras": 6,
-        "vistos": 928,
-        "carrito": 79,
-        "comprados": 6
+        "sesiones": 24948,
+        "ingresos": 82411.95,
+        "cr": 0.0051,
+        "ticket": 638.85,
+        "compras": 129,
+        "vistos": 24903,
+        "carrito": 1939,
+        "comprados": 161
       },
       "por_hora": [
         {
           "h": 0,
           "ses_proy": null,
-          "ses_real": 870,
+          "ses_real": 871,
           "ing_real": 1058.65
         },
         {
           "h": 1,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 406,
+          "ing_real": 1239.0
         },
         {
           "h": 2,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 259,
+          "ing_real": 0.0
         },
         {
           "h": 3,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 169,
+          "ing_real": 0.0
         },
         {
           "h": 4,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 216,
+          "ing_real": 0.0
         },
         {
           "h": 5,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 311,
+          "ing_real": 1127.0
         },
         {
           "h": 6,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 550,
+          "ing_real": 0.0
         },
         {
           "h": 7,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 793,
+          "ing_real": 1851.0
         },
         {
           "h": 8,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 953,
+          "ing_real": 3249.65
         },
         {
           "h": 9,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1255,
+          "ing_real": 6710.45
         },
         {
           "h": 10,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1410,
+          "ing_real": 5068.8
         },
         {
           "h": 11,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1601,
+          "ing_real": 7897.0
         },
         {
           "h": 12,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1504,
+          "ing_real": 6458.95
         },
         {
           "h": 13,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1503,
+          "ing_real": 5758.7
         },
         {
           "h": 14,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1589,
+          "ing_real": 9872.0
         },
         {
           "h": 15,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1523,
+          "ing_real": 1659.0
         },
         {
           "h": 16,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1472,
+          "ing_real": 3034.3
         },
         {
           "h": 17,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1467,
+          "ing_real": 454.1
         },
         {
           "h": 18,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1425,
+          "ing_real": 6604.0
         },
         {
           "h": 19,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1421,
+          "ing_real": 8512.65
         },
         {
           "h": 20,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1450,
+          "ing_real": 4839.8
         },
         {
           "h": 21,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1449,
+          "ing_real": 6487.9
         },
         {
           "h": 22,
           "ses_proy": null,
-          "ses_real": null,
-          "ing_real": null
+          "ses_real": 1351,
+          "ing_real": 529.0
         },
         {
           "h": 23,
@@ -1382,16 +1799,88 @@
       ],
       "campanas": [
         {
-          "nombre": "UM_META_EFE_SALES_AON_PROSPECTING",
-          "sesiones": 32,
-          "compras": 2,
-          "ingresos": 78.0
+          "nombre": "EFE_google_pmax_aon_linea_hard_2024_conversiones_ecommerce",
+          "sesiones": 4407,
+          "compras": 30,
+          "ingresos": 8933.45
         },
         {
-          "nombre": "EFE_google_pmax_aon_linea_hard_2024_conversiones_ecommerce",
-          "sesiones": 109,
+          "nombre": "EFE_google_pmax_aon_high_ticket_2024_PROVINCIA_conversiones",
+          "sesiones": 1698,
+          "compras": 8,
+          "ingresos": 4290.9
+        },
+        {
+          "nombre": "EFE_google_shopping_marca_tactica_2024_conversiones_top-index",
+          "sesiones": 538,
+          "compras": 2,
+          "ingresos": 3212.0
+        },
+        {
+          "nombre": "EFE_google_pmax_lineablanca_set_2024_conversiones",
+          "sesiones": 899,
           "compras": 1,
-          "ingresos": 69.0
+          "ingresos": 1906.0
+        },
+        {
+          "nombre": "EFE_google_search_brand_aon_2024_conversiones",
+          "sesiones": 7,
+          "compras": 1,
+          "ingresos": 857.65
+        },
+        {
+          "nombre": "UM_META_EFE_SALES_AON_PROSPECTING",
+          "sesiones": 680,
+          "compras": 5,
+          "ingresos": 395.0
+        },
+        {
+          "nombre": "UM_META_EFE_SALES_CATALOGO_BOMBAS",
+          "sesiones": 366,
+          "compras": 3,
+          "ingresos": 337.0
+        },
+        {
+          "nombre": "EFE_google_pmax_aon_low-ticket_2024_conversiones",
+          "sesiones": 583,
+          "compras": 1,
+          "ingresos": 273.0
+        },
+        {
+          "nombre": "--sanitized--",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_social-media_facebook_conversiones-LINEA_BLANCA",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_social-media_facebook_conversiones-HOGAR",
+          "sesiones": 7,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_facebook_conversiones_CATALOGO_PADS",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_facebook_conversiones_catalogo_VIDEO",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_social-media_facebook_2026_conversiones-telefonía",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
         },
         {
           "nombre": "Facebook Ads (sin catalogar: 120249469296000225)",
@@ -1401,104 +1890,698 @@
         },
         {
           "nombre": "57306961-202611_EFE_WORKFLOWS",
-          "sesiones": 2,
+          "sesiones": 21,
           "compras": 0,
           "ingresos": 0.0
         },
         {
-          "nombre": "EFE-TRAFICO-AON-JUN26",
-          "sesiones": 49,
-          "compras": 0,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "EFE_google_display_home_2024_trafico_ecommerce",
-          "sesiones": 159,
-          "compras": 0,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "EFE_google_pmax_aon_high_ticket_2024_PROVINCIA_conversiones",
-          "sesiones": 55,
-          "compras": 0,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "EFE_google_pmax_aon_low-ticket_2024_conversiones",
-          "sesiones": 19,
-          "compras": 0,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "EFE_google_pmax_lineablanca_set_2024_conversiones",
-          "sesiones": 30,
-          "compras": 0,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "EFE_google_shopping_marca_tactica_2024_conversiones_top-index",
-          "sesiones": 11,
-          "compras": 0,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "EFE_social-media_facebook_2026_conversiones-climatizacion_UM",
+          "nombre": "60576590-202612_EFE_WORFLOWS",
           "sesiones": 3,
           "compras": 0,
           "ingresos": 0.0
         },
         {
-          "nombre": "EFE_social-media_facebook_conversiones-LINEA_BLANCA_UM",
-          "sesiones": 2,
-          "compras": 0,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "EFE_social-media_facebook_conversiones-TELEFONIA_UM",
-          "sesiones": 5,
-          "compras": 0,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "UM_META_EFE_SALES_AON_PROSPECTING_UM",
+          "nombre": "CURACAO_social-media_facebook_conversiones-HOGAR",
           "sesiones": 1,
           "compras": 0,
           "ingresos": 0.0
         },
         {
-          "nombre": "UM_META_EFE_SALES_CATALOGO_BOMBAS",
-          "sesiones": 22,
+          "nombre": "EFE-TRAFICO-AON-JUN26",
+          "sesiones": 2670,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFECTIVA_FB_AON_2026_ALCANCE_PRESTAMOS_ELECTRO",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_XMAS_REVIEWS_CREADORES_SALES",
+          "sesiones": 2,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_google_display_home_2024_trafico_ecommerce",
+          "sesiones": 220,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_google_display_sin_feed_aon_2024_trafico",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_social-media_facebook_04-25_conversiones-LÍNEA_BLANCA",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_social-media_facebook_2024_12_conversiones-ACCESORIOS",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_social-media_facebook_2026_conversiones-climatizacion_UM",
+          "sesiones": 45,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_social-media_facebook_2026_conversiones-video_UM",
+          "sesiones": 33,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_social-media_facebook_conversiones-COMPUTO_UM",
+          "sesiones": 17,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_social-media_facebook_conversiones-HOGAR",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_social-media_facebook_conversiones-HOGAR_UM",
+          "sesiones": 3,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_social-media_facebook_conversiones-LINEA_BLANCA",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_social-media_facebook_conversiones-LINEA_BLANCA_UM",
+          "sesiones": 32,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_social-media_facebook_conversiones-TELEFONIA_UM",
+          "sesiones": 99,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_social-media_tiktok_alcance_REPOWER_LB",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_social-media_tiktok_alcance_SOLOXHOY",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_tiktok_2025_sales_VIDEOS_PRODUCTOS",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "EFE_tiktok_2025_sales_VIDEOS_PRODUCTOS_V2",
+          "sesiones": 4,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "MAYO 2023",
+          "sesiones": 1,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "UM_META_EFE_SALES_AON_PATROCINIOS",
+          "sesiones": 6,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "UM_META_EFE_SALES_AON_PROSPECTING_UM",
+          "sesiones": 5,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "efe_ctv",
+          "sesiones": 34,
+          "compras": 0,
+          "ingresos": 0.0
+        },
+        {
+          "nombre": "efe_ctv_ctv",
+          "sesiones": 8,
           "compras": 0,
           "ingresos": 0.0
         }
       ],
       "top_productos": [
         {
+          "nombre": "Horno microondas Oster POGGe2701 20LT",
+          "sku": "POGGE2701",
+          "vistos": 2,
+          "carrito": 6,
+          "comprados": 6,
+          "sesiones": 52,
+          "ingresos": 1374.0
+        },
+        {
+          "nombre": "Pack Fujifilm Película 20 Fotos",
+          "sku": "FUJIFILM02080",
+          "vistos": 36,
+          "carrito": 12,
+          "comprados": 6,
+          "sesiones": 32,
+          "ingresos": 414.0
+        },
+        {
+          "nombre": "Mesa Plegable Merci Hogar 150cm MESAPL150BL",
+          "sku": "MESAPL150BL",
+          "vistos": 133,
+          "carrito": 24,
+          "comprados": 5,
+          "sesiones": 150,
+          "ingresos": 445.0
+        },
+        {
+          "nombre": "Audífonos In Ear Redmi Buds 6 Play Negro + Morral",
+          "sku": "BGBUDS6PLKIT20",
+          "vistos": 75,
+          "carrito": 16,
+          "comprados": 4,
+          "sesiones": 70,
+          "ingresos": 196.0
+        },
+        {
+          "nombre": "Ventilador Torre Bord 60W con Control Remoto 15718R Negro",
+          "sku": "15718R NE BORD",
+          "vistos": 174,
+          "carrito": 13,
+          "comprados": 4,
+          "sesiones": 742,
+          "ingresos": 1396.0
+        },
+        {
           "nombre": "Audífonos True Wireless Dime 3 Negro",
           "sku": "S2DCW-R740",
-          "vistos": 1,
+          "vistos": 33,
+          "carrito": 8,
+          "comprados": 3,
+          "sesiones": 121,
+          "ingresos": 207.0
+        },
+        {
+          "nombre": "Enfriador De Aire Y Ventilador 4 En 1",
+          "sku": "34010900045293MP",
+          "vistos": 86,
+          "carrito": 10,
+          "comprados": 3,
+          "sesiones": 1168,
+          "ingresos": 1197.0
+        },
+        {
+          "nombre": "Lente Type-C Marrón",
+          "sku": "TYPECBBROWN",
+          "vistos": 70,
+          "carrito": 10,
+          "comprados": 3,
+          "sesiones": 74,
+          "ingresos": 57.0
+        },
+        {
+          "nombre": "Rapifresco Sole Ultra Cool 20LT",
+          "sku": "3120SOLRAP001",
+          "vistos": 145,
+          "carrito": 30,
+          "comprados": 3,
+          "sesiones": 1617,
+          "ingresos": 1797.0
+        },
+        {
+          "nombre": "TV Samsung 50\" FHD Mini Led M60H (2026)",
+          "sku": "UN50M60HAGXPE",
+          "vistos": 85,
+          "carrito": 0,
+          "comprados": 3,
+          "sesiones": 499,
+          "ingresos": 2997.0
+        },
+        {
+          "nombre": "Ventilador Torre Alfano ALT Gris",
+          "sku": "ALT",
+          "vistos": 40,
+          "carrito": 3,
+          "comprados": 3,
+          "sesiones": 600,
+          "ingresos": 777.0
+        },
+        {
+          "nombre": "Cargador de auto Ugreen 3 Puertos 130W Carga Rápida EC705-55511",
+          "sku": "EFEGC05569",
+          "vistos": 7,
+          "carrito": 4,
+          "comprados": 2,
+          "sesiones": 8,
+          "ingresos": 238.0
+        },
+        {
+          "nombre": "Celular Bmobile AX689 3G 16GB 512MM 4\" Negro",
+          "sku": "AX689NEGRO",
+          "vistos": 26,
+          "carrito": 0,
+          "comprados": 2,
+          "sesiones": 41,
+          "ingresos": 158.0
+        },
+        {
+          "nombre": "Foco mata Mosquitos 15W E27 2 en 1 LED",
+          "sku": "S1373",
+          "vistos": 20,
+          "carrito": 1,
+          "comprados": 2,
+          "sesiones": 21,
+          "ingresos": 78.0
+        },
+        {
+          "nombre": "Freidora de aire Coldex 6LT 1500W CX-AF6DIG",
+          "sku": "CX-AF6DIG",
+          "vistos": 78,
+          "carrito": 10,
+          "comprados": 2,
+          "sesiones": 302,
+          "ingresos": 318.0
+        },
+        {
+          "nombre": "Refrigeradora Indurama 529LT RI-795Di",
+          "sku": "RI-795DI",
+          "vistos": 83,
+          "carrito": 8,
+          "comprados": 2,
+          "sesiones": 474,
+          "ingresos": 3398.0
+        },
+        {
+          "nombre": "Refrigeradora Mabe Automatica 243LT Black Steel RMN245PAPRP0",
+          "sku": "RMN245PAPRP0",
+          "vistos": 37,
+          "carrito": 7,
+          "comprados": 2,
+          "sesiones": 598,
+          "ingresos": 1898.0
+        },
+        {
+          "nombre": "Silla Gamer Lyzor con Posapiés SGBLUTWN135A Azul y Negro",
+          "sku": "SGBLUTWN135A",
+          "vistos": 12,
+          "carrito": 3,
+          "comprados": 2,
+          "sesiones": 40,
+          "ingresos": 458.0
+        },
+        {
+          "nombre": "Starlink Kit Estándar V4 Internet de Alta Velocidad Blanco",
+          "sku": "S100019053",
+          "vistos": 29,
+          "carrito": 6,
+          "comprados": 2,
+          "sesiones": 71,
+          "ingresos": 2018.0
+        },
+        {
+          "nombre": "Ventilador Box Bord 12\" 55W 15665 Blanco",
+          "sku": "15665 NE BORD",
+          "vistos": 94,
+          "carrito": 0,
+          "comprados": 2,
+          "sesiones": 661,
+          "ingresos": 238.0
+        },
+        {
+          "nombre": "Ventilador Imaco 57W FSM370P Negro",
+          "sku": "FSM370P",
+          "vistos": 53,
+          "carrito": 14,
+          "comprados": 2,
+          "sesiones": 44,
+          "ingresos": 398.0
+        },
+        {
+          "nombre": "Ventilador Industrial Bord 3 Velocidades V2000",
+          "sku": "V2000 BORD",
+          "vistos": 209,
+          "carrito": 22,
+          "comprados": 2,
+          "sesiones": 693,
+          "ingresos": 458.0
+        },
+        {
+          "nombre": "Ventilador Torre Bord 45W 15830 Negro",
+          "sku": "15830 NE BORD",
+          "vistos": 376,
+          "carrito": 15,
+          "comprados": 2,
+          "sesiones": 927,
+          "ingresos": 498.0
+        },
+        {
+          "nombre": "Ventilador de Piso Coldex con Control Remoto CX-FANA2070",
+          "sku": "CX-FANA2070",
+          "vistos": 90,
+          "carrito": 4,
+          "comprados": 2,
+          "sesiones": 622,
+          "ingresos": 458.0
+        },
+        {
+          "nombre": "APPLE IPHONE 16 128GB - NEGRO",
+          "sku": "17849235382MP",
+          "vistos": 6,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 32,
+          "ingresos": 3099.0
+        },
+        {
+          "nombre": "Audifonos Soundpeats Space Negro 123hrs",
+          "sku": "SPE_SPACE_NG4352MP",
+          "vistos": 2,
           "carrito": 1,
           "comprados": 1,
           "sesiones": 5,
-          "ingresos": 69.0
+          "ingresos": 129.0
+        },
+        {
+          "nombre": "Audífonos Over Ear Skullcandy Icon 180 Black",
+          "sku": "S5IEW-T740",
+          "vistos": 8,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 83,
+          "ingresos": 99.0
+        },
+        {
+          "nombre": "Audífonos Over Ear Skullcandy Riff Wireless 2 Black",
+          "sku": "S5PRW-P740",
+          "vistos": 39,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 122,
+          "ingresos": 99.0
+        },
+        {
+          "nombre": "Audífonos True Wireless  Skullcandy Smokin Buds Flame",
+          "sku": "S2TAW-T967",
+          "vistos": 14,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 98,
+          "ingresos": 59.0
+        },
+        {
+          "nombre": "Audífonos True Wireless Skullcandy Dime Evo Black",
+          "sku": "S2DTW-S740",
+          "vistos": 39,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 117,
+          "ingresos": 119.0
+        },
+        {
+          "nombre": "Audífonos True Wireless Skullcandy Push Play Active Black",
+          "sku": "S2PPW-S749",
+          "vistos": 42,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 137,
+          "ingresos": 129.0
+        },
+        {
+          "nombre": "Audífonos True Wireless Skullcandy Sesh Anc Active Black",
+          "sku": "S2SAW-S749",
+          "vistos": 18,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 111,
+          "ingresos": 149.0
+        },
+        {
+          "nombre": "Audífonos True Wireless Skullcandy Smokin Buds Black",
+          "sku": "S2TAW-R740",
+          "vistos": 98,
+          "carrito": 7,
+          "comprados": 1,
+          "sesiones": 151,
+          "ingresos": 59.0
         },
         {
           "nombre": "Audífonos True Wireless Skullcandy Smokin Buds Bone",
           "sku": "S2TAW-S951",
-          "vistos": 4,
-          "carrito": 1,
+          "vistos": 28,
+          "carrito": 4,
+          "comprados": 1,
+          "sesiones": 75,
+          "ingresos": 59.0
+        },
+        {
+          "nombre": "Bicicleta Monarette 12\" Spicy Magenta Pop",
+          "sku": "57123012617778X",
+          "vistos": 3,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 11,
+          "ingresos": 289.0
+        },
+        {
+          "nombre": "Bicicleta Monarette 16\" Riviera Rojo",
+          "sku": "57416009312239X",
+          "vistos": 0,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 13,
+          "ingresos": 299.0
+        },
+        {
+          "nombre": "Bicicleta Monark 20\" Daisy Spring Rosado",
+          "sku": "57416007611458X",
+          "vistos": 1,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 9,
+          "ingresos": 509.0
+        },
+        {
+          "nombre": "Bicicleta Monark 24\" Romantic Teen Gris Claro",
+          "sku": "57118000612624X",
+          "vistos": 2,
+          "carrito": 0,
           "comprados": 1,
           "sesiones": 5,
+          "ingresos": 749.0
+        },
+        {
+          "nombre": "Cable Xiaomi 6A tipo USB a tipo C H26250",
+          "sku": "PZC952099",
+          "vistos": 2,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 10,
           "ingresos": 59.0
+        },
+        {
+          "nombre": "Caja China Mr Grill Chica + Parrilla + Carbón",
+          "sku": "MDL22",
+          "vistos": 50,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 90,
+          "ingresos": 199.0
+        },
+        {
+          "nombre": "Caja China Mr Grill Mini Nogal + Parrilla de Varillas",
+          "sku": "CCMININOGAL+PV",
+          "vistos": 55,
+          "carrito": 4,
+          "comprados": 1,
+          "sesiones": 110,
+          "ingresos": 109.0
+        },
+        {
+          "nombre": "Campana Extractora Sole 60CM 3 Velocidades Nyx TURE96CO",
+          "sku": "GTX-TURE96CO",
+          "vistos": 10,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 33,
+          "ingresos": 265.0
+        },
+        {
+          "nombre": "Cargador Xiaomi 33W + Cable Carga rápida ",
+          "sku": "PS26525654",
+          "vistos": 11,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 22,
+          "ingresos": 69.0
+        },
+        {
+          "nombre": "Cargador Xiaomi 45W Gan USB-C + Cable MDY-17-EA",
+          "sku": "S2110",
+          "vistos": 1,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 11,
+          "ingresos": 119.0
+        },
+        {
+          "nombre": "Celular Bmobile W125K 4GB 512MB 3G 2.4\" Azul",
+          "sku": "W125KAZUL",
+          "vistos": 17,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 29,
+          "ingresos": 79.0
+        },
+        {
+          "nombre": "Celular Honor 600e 256GB 8GB 6.6\" Grey + Choiche Earbuds X7 Lite",
+          "sku": "P39763872",
+          "vistos": 2,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 33,
+          "ingresos": 1749.0
+        },
+        {
+          "nombre": "Celular Motorola Moto G47 128GB 4GB 6.72\" Gris",
+          "sku": "MOTOG47GRI128IN",
+          "vistos": 10,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 548,
+          "ingresos": 749.0
+        },
+        {
+          "nombre": "Celular Samsung Galaxy A57 5G 256GB 8GB 6.7\" Dark Blue",
+          "sku": "SM-A576BDBNLTP",
+          "vistos": 129,
+          "carrito": -2,
+          "comprados": 1,
+          "sesiones": 753,
+          "ingresos": 1699.0
+        },
+        {
+          "nombre": "Celular Xiaomi Redmi Note 15 256GB 8GB 6.7\" Black",
+          "sku": "NOTE15BLACK",
+          "vistos": 11,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 68,
+          "ingresos": 899.0
+        },
+        {
+          "nombre": "Cocina Indurama 4 Hornillas Granada Zafiro Croma",
+          "sku": "GRANADA ZAF",
+          "vistos": 27,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 387,
+          "ingresos": 899.0
         },
         {
           "nombre": "Cocina Indurama 4 Quemadores 85CM Fontana Gris",
           "sku": "FONTANA GRIS",
-          "vistos": 1,
+          "vistos": 36,
+          "carrito": 6,
+          "comprados": 1,
+          "sesiones": 215,
+          "ingresos": 429.0
+        },
+        {
+          "nombre": "Cocina de pie Indurama 4 52cm Cadiz Gris",
+          "sku": "CADIZ GRIS",
+          "vistos": 21,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 59,
+          "ingresos": 599.0
+        },
+        {
+          "nombre": "Cocina de pie Mabe 4 Hornillas a Gas CMP6010FG1 Silver",
+          "sku": "CMP6010FG1",
+          "vistos": 52,
+          "carrito": 7,
+          "comprados": 1,
+          "sesiones": 397,
+          "ingresos": 599.0
+        },
+        {
+          "nombre": "Colchón Paraíso Royal Prince 2PLZ+ 2 Almohadas",
+          "sku": "ROP-135-OC_N-N",
+          "vistos": 17,
+          "carrito": 8,
+          "comprados": 1,
+          "sesiones": 46,
+          "ingresos": 859.0
+        },
+        {
+          "nombre": "Colgador de Ropa Perchero Plegable 3 Niveles Tender Tendedero Secar",
+          "sku": "TEND-SEC-3N4190MP",
+          "vistos": 2,
           "carrito": 1,
           "comprados": 1,
-          "sesiones": 11,
-          "ingresos": 429.0
+          "sesiones": 5,
+          "ingresos": 59.9
+        },
+        {
+          "nombre": "Congelador Indurama 297LT CI-320DG",
+          "sku": "CI-320DG",
+          "vistos": 7,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 15,
+          "ingresos": 999.0
+        },
+        {
+          "nombre": "Congeladora Coldex 508LT 2 Puertas CH50PLUS Blanco",
+          "sku": "CH50PLUS",
+          "vistos": 40,
+          "carrito": 5,
+          "comprados": 1,
+          "sesiones": 215,
+          "ingresos": 1999.0
+        },
+        {
+          "nombre": "Congeladora Ilumi 440LT TFI-4402DG Gris",
+          "sku": "TFI-4402DG",
+          "vistos": 11,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 50,
+          "ingresos": 2299.0
+        },
+        {
+          "nombre": "Convertidor RCA a HDMI Video Full HD",
+          "sku": "ACCNIN82623580MP",
+          "vistos": 2,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 3,
+          "ingresos": 29.9
         },
         {
           "nombre": "Cámara de llanta para bicicleta BKS 29\" ",
@@ -1506,914 +2589,554 @@
           "vistos": 2,
           "carrito": 0,
           "comprados": 1,
-          "sesiones": 2,
+          "sesiones": 3,
           "ingresos": 21.0
         },
         {
-          "nombre": "Lente Type-C Marrón",
-          "sku": "TYPECBBROWN",
-          "vistos": 5,
-          "carrito": 2,
+          "nombre": "Dormitorio Cajones Paraíso Royal Prince 2PLZ + Almohada",
+          "sku": "DOR-ROP-135-CJ1",
+          "vistos": 1,
+          "carrito": 1,
           "comprados": 1,
-          "sesiones": 4,
-          "ingresos": 19.0
+          "sesiones": 5,
+          "ingresos": 1749.0
+        },
+        {
+          "nombre": "Drone DJI Mini 5 Pro Fly More RC2 42GB",
+          "sku": "CN9406474NA8",
+          "vistos": 3,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 19,
+          "ingresos": 4699.0
+        },
+        {
+          "nombre": "Enchufe inteligente Nexxt Solutions Home para interiores Matter",
+          "sku": "MM107NXT18",
+          "vistos": 20,
+          "carrito": 6,
+          "comprados": 1,
+          "sesiones": 24,
+          "ingresos": 29.0
+        },
+        {
+          "nombre": "Extractor de jugos Indurama 1.1LT EI-CR Acero Inoxidable",
+          "sku": "EI-CR",
+          "vistos": 5,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 20,
+          "ingresos": 179.0
+        },
+        {
+          "nombre": "Frigobar Bord 93LT Inverter",
+          "sku": "MI120SINV-M",
+          "vistos": 7,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 122,
+          "ingresos": 449.0
+        },
+        {
+          "nombre": "Garantía Plus Refrigeradora por 1 año Adicional ",
+          "sku": "GEXPLUSREF31",
+          "vistos": 2,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 5,
+          "ingresos": 225.0
+        },
+        {
+          "nombre": "GoPro Hero 12 Black",
+          "sku": "CHDHX-121-RW",
+          "vistos": 15,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 36,
+          "ingresos": 999.0
+        },
+        {
+          "nombre": "Juego de Dormitorio Forli Aria 2PLZ + Almohada",
+          "sku": "FR171082",
+          "vistos": 28,
+          "carrito": 4,
+          "comprados": 1,
+          "sesiones": 70,
+          "ingresos": 599.0
+        },
+        {
+          "nombre": "Lavadora LG 19KG TurboDrum WT19BVTB Negro Claro",
+          "sku": "WT19BVTB",
+          "vistos": 18,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 255,
+          "ingresos": 1399.0
+        },
+        {
+          "nombre": "Lavadora LG TurboDrum 13 KG WT13BVTB Negro Claro",
+          "sku": "WT13BVTB",
+          "vistos": 17,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 438,
+          "ingresos": 999.0
+        },
+        {
+          "nombre": "Lavadora Mabe 16KG Propela Automática LMA6120WDGBB0 Diamond Gray",
+          "sku": "LMA6120WDGBB0",
+          "vistos": 5,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 57,
+          "ingresos": 1099.0
+        },
+        {
+          "nombre": "Lavadora Mabe 16KG Semiautomática LMD6124PBBB0 Blanco",
+          "sku": "DM-LMD6124PBBB0",
+          "vistos": 7,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 56,
+          "ingresos": 869.0
+        },
+        {
+          "nombre": "Licuadora Glass Pro Coldex 2LT 1500W",
+          "sku": "CX-LIC2/1500DR",
+          "vistos": 8,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 131,
+          "ingresos": 159.0
+        },
+        {
+          "nombre": "Licuadora Imaco 1.5LT 450W BLS509 Acero",
+          "sku": "BLS509",
+          "vistos": 2,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 64,
+          "ingresos": 119.0
+        },
+        {
+          "nombre": "Licuadora ProBlend 2L 1200w 12 velocidades HR2242_90 Philips",
+          "sku": "HR2242_905174MP",
+          "vistos": 44,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 1,
+          "ingresos": 286.9
+        },
+        {
+          "nombre": "Licuadora Ultra Pro Coldex 2LT 1600W",
+          "sku": "CX-LIC2/1600D",
+          "vistos": 3,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 110,
+          "ingresos": 259.0
+        },
+        {
+          "nombre": "Mat para entrenamiento Sport Fitness 10MM + Ligas FP-130627 Negro",
+          "sku": "FP-130627",
+          "vistos": 8,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 6,
+          "ingresos": 59.0
+        },
+        {
+          "nombre": "Minipimer Thomas 600W TH-8725",
+          "sku": "TH-8725",
+          "vistos": 19,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 24,
+          "ingresos": 99.0
+        },
+        {
+          "nombre": "Minoxidil Kirkland 5% Aumento Cabello y Barba Pack X3 de 60 mL",
+          "sku": "RD285795MP",
+          "vistos": 2,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 1,
+          "ingresos": 92.0
+        },
+        {
+          "nombre": "Morral Antirrobo con Clave Bolso Negro",
+          "sku": "S1598",
+          "vistos": 18,
+          "carrito": 4,
+          "comprados": 1,
+          "sesiones": 18,
+          "ingresos": 69.0
+        },
+        {
+          "nombre": "Mouse Gamer Cybertel Killer 7200 Dpi RGB",
+          "sku": "MOU2024306",
+          "vistos": 3,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 2,
+          "ingresos": 69.0
+        },
+        {
+          "nombre": "Mouse pad gamer Logitech talla M G240 Negro",
+          "sku": "G240",
+          "vistos": 8,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 7,
+          "ingresos": 50.0
+        },
+        {
+          "nombre": "Máquina de Hielo Ilumi 60LT MH-60",
+          "sku": "MH-60",
+          "vistos": 9,
+          "carrito": 4,
+          "comprados": 1,
+          "sesiones": 46,
+          "ingresos": 3209.0
+        },
+        {
+          "nombre": "Olla Arrocera Indurama 850W OAI-22R",
+          "sku": "OAI-22R",
+          "vistos": 0,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 19,
+          "ingresos": 129.0
+        },
+        {
+          "nombre": "Olla arrocera Thomas 2.2LT TH-36P",
+          "sku": "TH-36 P",
+          "vistos": 11,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 71,
+          "ingresos": 99.0
+        },
+        {
+          "nombre": "Pack Forli 2 Almohadas Smooth",
+          "sku": "FR151860",
+          "vistos": 0,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 6,
+          "ingresos": 129.0
+        },
+        {
+          "nombre": "Refrigeradora Bord 187LT RE190LFS-M",
+          "sku": "RE190LFS-M",
+          "vistos": 42,
+          "carrito": 5,
+          "comprados": 1,
+          "sesiones": 195,
+          "ingresos": 549.0
         },
         {
           "nombre": "Refrigeradora Bord 202LT Frost RE207FS-M Silver",
           "sku": "RE207FS-M",
-          "vistos": 5,
-          "carrito": 2,
+          "vistos": 54,
+          "carrito": 4,
           "comprados": 1,
-          "sesiones": 12,
+          "sesiones": 238,
           "ingresos": 649.0
         },
         {
-          "nombre": " Impresora Multifuncional HP Smart Tank 720 Sistema Continuo, Color, Wi-Fi, Dúplex (Impresión a doble cara), HP App",
-          "sku": "TANK 720 WL",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
+          "nombre": "Refrigeradora Coldex 263LT NF RX280PLUS",
+          "sku": "RX 280 PLUS",
+          "vistos": 40,
+          "carrito": 9,
+          "comprados": 1,
+          "sesiones": 661,
+          "ingresos": 999.0
         },
         {
-          "nombre": " PRE-VENTA IPHONE 18 PRO MAX 1TB BLACK - ESIM",
-          "sku": "18PROMAX1TBBLACK5903MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Refrigeradora Electrolux 138LT 2 Puertas ERT18G2HNW",
+          "sku": "GTX-ERT18G2HNW",
+          "vistos": 44,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 125,
+          "ingresos": 665.0
         },
         {
-          "nombre": " PRE-VENTA IPHONE 18 PRO MAX 1TB BURGUNDY - ESIM",
-          "sku": "18PROMAX1TBBURGUNDY5903MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Refrigeradora Electrolux 285LT Bottom Freeze ERBA29V2HVB",
+          "sku": "ERBA29V2HVB",
+          "vistos": 7,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 52,
+          "ingresos": 1559.0
         },
         {
-          "nombre": " PRE-VENTA IPHONE 18 PRO MAX 1TB GLACIER - ESIM",
-          "sku": "18PROMAX1TBGLACIER5903MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Refrigeradora Electrolux 315LT Top Freezer No Frost Dispensador Negra ",
+          "sku": "ERT34A2P6DC",
+          "vistos": 5,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 444,
+          "ingresos": 1299.0
         },
         {
-          "nombre": " PRE-VENTA IPHONE 18 PRO MAX 2TB BLACK - ESIM",
-          "sku": "18PROMAX2TBBLACK5903MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Refrigeradora Mabe 520LT Side by Side No Frost MSD565QMLSS0 Inox",
+          "sku": "MSD565QMLSS0",
+          "vistos": 104,
+          "carrito": 11,
+          "comprados": 1,
+          "sesiones": 496,
+          "ingresos": 1599.0
         },
         {
-          "nombre": " PRE-VENTA IPHONE 18 PRO MAX 2TB GLACIER - ESIM",
-          "sku": "18PROMAX2TBGLACIER5903MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Refrigeradora Samsung 301LT Top Freezer con dispensador RT31DG5220S9PE Silver",
+          "sku": "RT31DG5220S9PE",
+          "vistos": 55,
+          "carrito": 6,
+          "comprados": 1,
+          "sesiones": 230,
+          "ingresos": 1549.0
         },
         {
-          "nombre": " Set de ollas Bord Vulcano 13 Piezas Antiadherente",
-          "sku": "13VULCANO",
+          "nombre": "Sartén Eléctrica Record Multicocción Negra",
+          "sku": "RE2106400001",
+          "vistos": 3,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 11,
+          "ingresos": 85.0
+        },
+        {
+          "nombre": "Secadora a gas Mabe 22KG SMG47N8MSBBB0 Blanco",
+          "sku": "SMG47N8MSBBB0",
           "vistos": 2,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 22,
+          "ingresos": 2449.0
         },
         {
-          "nombre": "2 Cortinas de Luces con Panel Solar Ambar 3x3 Cascada de Luces Hada",
-          "sku": "1000089534266MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Set de Ollas Coldex 9PZ Culinaria",
+          "sku": "CDCULINARIA9",
+          "vistos": 7,
+          "carrito": -1,
+          "comprados": 1,
+          "sesiones": 34,
+          "ingresos": 199.0
         },
         {
-          "nombre": "2 Und Extractor De Polvo De Uñas 40W",
-          "sku": "ACE17_25516MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "nombre": "Set de Vajilla Bord 16PZS Naturaleza",
+          "sku": "SETX16VAJINAT",
+          "vistos": 35,
+          "carrito": 3,
+          "comprados": 1,
+          "sesiones": 48,
+          "ingresos": 59.0
         },
         {
-          "nombre": "3 En 1 Shampoo 1lt. + Cera Fiber 85g American Crew",
-          "sku": "AMCRSHAF20014519MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "3 SACACORCHO ELECTRICO ROJO",
-          "sku": "MAY53_35267MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "3 Und Extractor De Polvo De Uñas 40W",
-          "sku": "ACE17_35516MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "3 en 1 Shampoo Acondicionador  Body Wash American Crew 250ml",
-          "sku": "AC3EN005014519MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "3 en 1 Shampoo Acondicionador Body Wash American Crew 1000 ml",
-          "sku": "AMCRSHA00014519MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "4 Pilas de Litio Recargable Beston AA 1.5V USB Tipo C 2AC-60",
-          "sku": "S1996",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AIRE ACONDICIONADO - ARCTIC AIR ultra",
-          "sku": "MAY1035267MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AIRE ACONDICIONADO LINSHOP PERÚ MINI",
-          "sku": "PMP20000287192-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 53,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AIRE ACONDICIONADO POR CONDUCTOS LINSHOP PERÚ Y PURIFICADOR PORTÁTI",
-          "sku": "PMP20000164837-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 53,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ANKER 322 Cable USB-C a USB-C de 6 Pies Trenzado - Negro",
-          "sku": "A81F6H113940MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ANKER Cable USB-C a USB-C 2.0 de 1 Metro de Nylon Trenzado - Negro",
-          "sku": "A8752H113940MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ANKER Cable USB-C a USB-C 240W de 3 Pies Trenzado - Blanco",
-          "sku": "A82E2H213940MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ANKER Cable USB-C a USB-C 240W de 3 Pies Trenzado - Negro",
-          "sku": "A82E2H113940MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ANKER Nano Power Bank 5,000mAh Ultrafino - Blanco",
-          "sku": "A1665H213940MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ANKER Nano Power Bank 5,000mAh Ultrafino - Negro",
-          "sku": "A1665H113940MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ANKER Zolo Cable USB-C a USB-C 240W - Blanco",
-          "sku": "A8060H223940MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APARADOR GALO 4 PUERTAS 6 ESTANTES BLANCO NOGAL 180CM",
-          "sku": "PS0077575732MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APARADOR RECIBIDOR BENTON CON ESTANTE ROBLE NEGRO 160X80CM AliMueblesjyl",
-          "sku": "PS0077635732MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APARADOR RECIBIDOR EN L MACROS CON ESTANTES ROBLE 160X82CM AliMueblesjyl",
-          "sku": "PS0077615732MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APARADOR RECIBIDOR LEWES 2 CAJONES ROBLE BLANCO 160X85CM AliMueblesjyl",
-          "sku": "PS0077645732MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APARADOR RECIBIDOR MASSAL CON ESTANTES ROBLE NEGRO 160X82CM AliMueblesjyl",
-          "sku": "PS0077605732MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APARADOR RONDALL 4 PUERTAS COLOR ROBLE 180CM",
-          "sku": "PS0077595732MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE IPAD AIR 11 CHIP M3 256GB WIFI - PURPLE",
-          "sku": "IPAM3256034263MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
+          "nombre": "Silla Gamer Con Masajeador Lumbar Playpro X1 Negro Base De Metal",
+          "sku": "SLS9901014364MP",
+          "vistos": 4,
+          "carrito": 1,
+          "comprados": 1,
           "sesiones": 4,
-          "ingresos": 0.0
+          "ingresos": 305.0
         },
         {
-          "nombre": "APPLE IPHONE 16 128GB - AZUL",
-          "sku": "17946515382MP",
+          "nombre": "Silla Gamer Gris",
+          "sku": "SKGR135B",
+          "vistos": 17,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 44,
+          "ingresos": 279.0
+        },
+        {
+          "nombre": "TV LG 75\" NANO 4K UHD Smart 75NU830BPSA",
+          "sku": "75NU830BPSA",
+          "vistos": 15,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 465,
+          "ingresos": 1999.0
+        },
+        {
+          "nombre": "Visicooler Electrolux 365L ERG36A5P6AB Negro",
+          "sku": "ERG36A5P6AB",
+          "vistos": 10,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 80,
+          "ingresos": 1799.0
+        },
+        {
+          "nombre": "Vitrina Exhibidora Bord 309LT EX309-M",
+          "sku": "EX309-M",
+          "vistos": 51,
+          "carrito": 4,
+          "comprados": 1,
+          "sesiones": 205,
+          "ingresos": 1699.0
+        },
+        {
+          "nombre": "Tablet Lenovo Idea Tab Plus 12.1\" 8GB RAM 256GB",
+          "sku": "ZAG70837PE",
+          "vistos": 13,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 107,
+          "ingresos": 1349.0
+        },
+        {
+          "nombre": "Tablet Lenovo Idea Tab 11\" 2.5K 90Hz MediaTek Dimensity 6300 8GB 128GB UFS ",
+          "sku": "ZAFR0196PE",
+          "vistos": 18,
+          "carrito": -1,
+          "comprados": 1,
+          "sesiones": 125,
+          "ingresos": 949.0
+        },
+        {
+          "nombre": "TV Caixun 50\" Led UHD Roku TV C50V1UR",
+          "sku": "C50V1UR",
+          "vistos": 9,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 80,
+          "ingresos": 769.0
+        },
+        {
+          "nombre": "Torre de sonido LG XBOOM RNC7 Multi-Bluetooth Karaoke Star",
+          "sku": "RNC7",
+          "vistos": 6,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 18,
+          "ingresos": 749.0
+        },
+        {
+          "nombre": "Tablet Lenovo 8.7\" Tab One 128GB 4GB",
+          "sku": "ZAF00190PE",
+          "vistos": 12,
+          "carrito": 0,
+          "comprados": 1,
+          "sesiones": 183,
+          "ingresos": 489.0
+        },
+        {
+          "nombre": "TV Caixun 32\" Smart TV LED HD Roku TV C32V1HR ",
+          "sku": "C32V1HR",
+          "vistos": 27,
+          "carrito": -1,
+          "comprados": 1,
+          "sesiones": 115,
+          "ingresos": 379.0
+        },
+        {
+          "nombre": "Videojuego PS5 EA Sports FC 27 - Estandar",
+          "sku": "TWVS4001386",
+          "vistos": 3,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 23,
+          "ingresos": 349.0
+        },
+        {
+          "nombre": "Videojuego PS5 Grand Theft Auto - Preventa",
+          "sku": "TWVS4001384",
+          "vistos": 2,
+          "carrito": 2,
+          "comprados": 1,
+          "sesiones": 131,
+          "ingresos": 299.0
+        },
+        {
+          "nombre": "Ventilador Coldex 3 en 1 90W con Control Remoto CX-FANM1832",
+          "sku": "CX-FANM1832",
+          "vistos": 50,
+          "carrito": 7,
+          "comprados": 1,
+          "sesiones": 487,
+          "ingresos": 249.0
+        },
+        {
+          "nombre": "Ventilador Bord 18'' 3 en 1 80W 15752 PG Negro",
+          "sku": "15752 PGNE BORD",
+          "vistos": 128,
+          "carrito": -1,
+          "comprados": 1,
+          "sesiones": 668,
+          "ingresos": 199.0
+        },
+        {
+          "nombre": "Soundcore Liberty 5 White",
+          "sku": "A3957Z213940MP",
+          "vistos": 6,
+          "carrito": 1,
+          "comprados": 1,
+          "sesiones": 6,
+          "ingresos": 179.0
+        },
+        {
+          "nombre": "Smartwatch Xiaomi Redmi Watch 5 Active Black",
+          "sku": "PS16483252",
+          "vistos": 30,
+          "carrito": 4,
+          "comprados": 1,
+          "sesiones": 53,
+          "ingresos": 139.0
+        },
+        {
+          "nombre": "Smartband Xiaomi 9 Active 1.47\" Negro",
+          "sku": "PS39151638",
           "vistos": 1,
           "carrito": 0,
-          "comprados": 0,
-          "sesiones": 4,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE IPHONE 16 128GB - NEGRO",
-          "sku": "17849235382MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE IPHONE 16 128GB - ROSA",
-          "sku": "17940585382MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE IPHONE 16 128GB CHIP FISICO - NEGRO",
-          "sku": "1794651KSLOP5206MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE IPHONE 16 128GB CHIP FISICO - VERDE",
-          "sku": "179465198KSJ5206MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE MAC MINI M6 16GB RAM 512 GB SSD",
-          "sku": "9461306464633186MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE WATCH SERIES 11 (GPS) 46MM JET BLACK ALUMINIUM CON SPORT BAND",
-          "sku": "WTCH2026JTBL46MM5577MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE WATCH SERIES 11, 46MM GPS, SPACE GRAY SPORT BAND BLACK, TALLA M/L",
-          "sku": "apple58510113186MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE WATCH ULTRA 3 - BLACK",
-          "sku": "17822455410055970MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "APPLE WATCH ULTRA 3 49MM",
-          "sku": "T157216367013MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ARROCERA 3 EN 1 DE 15 TAZAS DIAMONDFORCE OSTER CKSTRC15DFSKE",
-          "sku": "379864576MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ASPIRADORA 3 EN 1 600W RAF - MODELO R8672",
-          "sku": "TMM-001275525MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ASPIRADORA LINSHOP PERÚ INALÁMBRICA MANO ANTI ÁCAR",
-          "sku": "PMP20000304261-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ASPIRADORA LINSHOP PERÚ MINI 3 EN 1",
-          "sku": "PMP20000363492-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ASPIRADORA LINSHOP PERÚ ROBOT SMART INTELIGENTE",
-          "sku": "PMP20000341318-15830MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "ASPIRADORA PORTATIL 4 EN 1 - APR1-2",
-          "sku": "APR1-25931MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONO CABLE CONECTOR TIPO C BASICO",
-          "sku": "2024812-24546MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONO GAMER CAMUFLADO GXT 332C MULTIPLATAFORMA TRUST",
-          "sku": "10002424546MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONO GAMER HAVIT H2010D NEGRO/OCRE",
-          "sku": "P00025267089MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONO GAMER HAVIT H2018U NEGRO/BLANCO",
-          "sku": "P00026637089MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONO GAMER HAVIT H2029U NEGRO",
-          "sku": "P00026627089MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONO GAMER HAVIT H2233D NEGRO/ROJO",
-          "sku": "P00025247089MP",
-          "vistos": 0,
-          "carrito": 1,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONO GAMER PARA PC T-DAGGER ATHOS NEGRO/VERDE",
-          "sku": "P00019907089MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONO LOGITECH A20X 90H BT BLANCO",
-          "sku": "EFEGC05497",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONO LOGITECH A20X 90H BT NEGRO",
-          "sku": "EFEGC05496",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONO LOGITECH G325 WIRELESS 40MM N",
-          "sku": "EFEGC05493",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONO LOGITECH G325 WIRELESS BLAN",
-          "sku": "EFEGC05495",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONO LOGITECH G325 WIRELESS LILA",
-          "sku": "EFEGC05494",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONO SKULLCANDY SMOKIN BUDS + SIDBAG MORRAL LILA",
-          "sku": "SMOKINBUDS_KIT44352MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONO SKULLCANDY SMOKIN BUDS + SIDBAG MORRAL ROSADO",
-          "sku": "SMOKINBUDS_KIT34352MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONOS BLUETOOTH GAMER M48",
-          "sku": "AQA0054232GRPMP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONOS EARPHONES LEX",
-          "sku": "YEP32M5133MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONOS GAMER MODELO K23",
-          "sku": "APA0034232GRPMP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONOS INALAMBRICOS  E60",
-          "sku": "AQA0014232MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDIFONOS JBL T110 JBLT110-BK",
-          "sku": "JBLT110BLKAM-ST",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AUDÍFONOS LICENCIADO DISEÑO MICKEY MOUSE PARA NIÑOS.",
-          "sku": "TMM-001845525MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AURICULAR BIAURAL VT8200 CON CABLE USB",
-          "sku": "8200_USB",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "AURICULAR BT VT X300BT DUO+USB DONGLE",
-          "sku": "300B_DONGLE",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Accesorio decorativo Reemplazo para mando PS5 Dualsense Azul",
-          "sku": "ACCPS58242",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Accesorio decorativo Reemplazo para mando PS5 Dualsense Celeste",
-          "sku": "ACCPS58244",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Accesorio decorativo Reemplazo para mando PS5 Dualsense Rojo",
-          "sku": "ACCPS58243",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Acondicionador Hidratante Daily Moisturizing American Crew Men 1000ml",
-          "sku": "AMCRFS02554519MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Convertidor DVI Macho 24+1 a VGA Hembra Blanco",
-          "sku": "ADA_006",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Convertidor Digital Audio Óptico A Rca",
-          "sku": "ADA_0184254MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Convertidor Hdmi A Rca C/audio Fullhd 1080p",
-          "sku": "ADA_0094254MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Convertidor Mini Hdmi (macho) A Hdmi (hembra)",
-          "sku": "ADA_0154254MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Convertidor Vga A Hdmi C/cable Audio, Video Fullhd",
-          "sku": "ADA_0274254MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador DisplayPort a HDMI Minku 4K 20CM DP-HDMI",
-          "sku": "S2090",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador HDMI Macho a VGA Hembra Convertidor Full HD BLANCO",
-          "sku": "ACCCOM82903580MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador HUB Tipo C 6 en 1 con HDMI 4k PD 100W 2 USB 3.0 SD/TF Compatible Laptop MacBook Tablet Celulares MOVISUN H601C",
-          "sku": "TEC_1724254MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Hub 8 En 1 Tipo C 4K Gigabit 1000 Mbps Multipuertos",
-          "sku": "69570335891MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Hub Tipo C 7 en 1 Displayport 8K 60Hz PD 100W - Multipuertos",
-          "sku": "69570675891MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Hub Ugreen 4 Puertos Usb-A Cable Alimentador Usb-A Cm653 15548",
-          "sku": "GC044502037MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Mini DisplayPort a HDMI Minku 4K 20CM MINIDP-HDMI",
-          "sku": "S2091",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador OTG Type C a Lightning para Iphone (Audio y Carga)",
-          "sku": "56215471934651463MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador OTG USB Macho a tipo C Hembra",
-          "sku": "CEL_2084254MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Otg De Microusb V8 A Lightning iPhone",
-          "sku": "CEL_1714254MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Otg De Microusb V8 A Tipo C",
-          "sku": "CEL_2064254MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador Tipo Y Ye De Plug 3.5mm A 2 Jack 3.5mm Micro Audio",
-          "sku": "ADAPTADORTIPOUAUDIOMICRO3644MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 2,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador USB C a HDMI 4K + 2 xUSB3.0 + MicroSD + PD Carga + TF",
-          "sku": "ACCCOM82913580MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador USB Nano Inalámbrico TL-WN725N - TP Link",
-          "sku": "TL-WN725N4513MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
-        },
-        {
-          "nombre": "Adaptador USB tipo C a 11 en 1 hub a HDMI 4K RJ45 PD SD Usb MacBook",
-          "sku": "adaptador11en12ipoc4203MP",
-          "vistos": 0,
-          "carrito": 0,
-          "comprados": 0,
-          "sesiones": 1,
-          "ingresos": 0.0
+          "comprados": 1,
+          "sesiones": 15,
+          "ingresos": 119.0
         }
       ],
       "busquedas": [
         {
-          "termino": "samsung a 26",
-          "busquedas": 7
+          "termino": "ventilador torre",
+          "busquedas": 57
         },
         {
-          "termino": "laptop lenovo loq",
-          "busquedas": 6
+          "termino": "enfriador de aire",
+          "busquedas": 42
         },
         {
-          "termino": "hervidor huevos",
-          "busquedas": 5
+          "termino": "aire acondicionado inverter",
+          "busquedas": 25
         },
         {
-          "termino": "montecarlo",
-          "busquedas": 5
-        },
-        {
-          "termino": "s25 ultra",
-          "busquedas": 4
+          "termino": "tv 32 pulgadas",
+          "busquedas": 18
         },
         {
           "termino": "ventilador imaco",
-          "busquedas": 4
+          "busquedas": 16
         },
         {
-          "termino": "blstxpg-bgw",
-          "busquedas": 3
+          "termino": "cocina indurama 4 hornillas",
+          "busquedas": 13
         },
         {
-          "termino": "carteras",
-          "busquedas": 3
+          "termino": "honor 600",
+          "busquedas": 13
         },
         {
-          "termino": "espumador de leche",
-          "busquedas": 3
+          "termino": "aire",
+          "busquedas": 12
         },
         {
-          "termino": "laptop lenovo legión",
-          "busquedas": 3
+          "termino": "enfriador",
+          "busquedas": 12
+        },
+        {
+          "termino": "iphone 18 pro max",
+          "busquedas": 11
         }
       ]
     }
@@ -2515,8 +3238,8 @@
         "fecha": "2026-12-07",
         "dia": "Lun",
         "proy": 27418,
-        "real": 36863,
-        "avance": 1.3444817273324094
+        "real": 36877,
+        "avance": 1.344992340798016
       }
     ],
     "TIENDAS EFE": [
@@ -2615,8 +3338,8 @@
         "fecha": "2026-12-07",
         "dia": "Lun",
         "proy": 21760,
-        "real": 25815,
-        "avance": 1.1863511029411764
+        "real": 25824,
+        "avance": 1.186764705882353
       }
     ]
   },
@@ -2625,11 +3348,11 @@
     "LA CURACAO": {
       "mes": "2026-12",
       "meta": 768000,
-      "real": 228531,
-      "avance": 0.29756640625,
+      "real": 262865,
+      "avance": 0.3422721354166667,
       "dias_cerrados": 7,
       "dias_mes": 31,
-      "proy_cierre": 976044,
+      "proy_cierre": 1010424,
       "dias": [
         {
           "fecha": "2026-12-01",
@@ -2677,14 +3400,14 @@
           "fecha": "2026-12-07",
           "dia": "Lun",
           "proy": 27418,
-          "real": 36863,
+          "real": 36877,
           "parcial": false
         },
         {
           "fecha": "2026-12-08",
           "dia": "Mar",
           "proy": 20813,
-          "real": 1027,
+          "real": 35347,
           "parcial": true
         },
         {
@@ -2853,11 +3576,11 @@
     "TIENDAS EFE": {
       "mes": "2026-12",
       "meta": 609524,
-      "real": 174988,
-      "avance": 0.2870895977845007,
+      "real": 199075,
+      "avance": 0.32660731981021257,
       "dias_cerrados": 7,
       "dias_mes": 31,
-      "proy_cierre": 747090,
+      "proy_cierre": 771207,
       "dias": [
         {
           "fecha": "2026-12-01",
@@ -2905,14 +3628,14 @@
           "fecha": "2026-12-07",
           "dia": "Lun",
           "proy": 21760,
-          "real": 25815,
+          "real": 25824,
           "parcial": false
         },
         {
           "fecha": "2026-12-08",
           "dia": "Mar",
           "proy": 16518,
-          "real": 870,
+          "real": 24948,
           "parcial": true
         },
         {
@@ -3079,5 +3802,5 @@
       ]
     }
   },
-  "hora_corte": 1
+  "hora_corte": 23
 }
