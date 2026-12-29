@@ -1,16 +1,11 @@
 {
-  "generado": "2026-12-27T18:20:46-05:00",
-  "fecha_hoy": "2026-12-27",
+  "generado": "2026-12-28T21:39:08-05:00",
+  "fecha_hoy": "2026-12-28",
   "modo": "diario",
   "fuente_dias_cerrados": "sheet_reporte_diario",
   "marcas": {
     "TIENDAS EFE": {
       "por_dia": {
-        "2026-10-28": {
-          "venta_neta": 46375.06,
-          "cr_neto": 0.004243,
-          "ticket_neto": 843.18
-        },
         "2026-10-29": {
           "venta_neta": 13899.07,
           "cr_neto": 0.00375,
@@ -277,24 +272,44 @@
           "ticket_neto": 598.6
         },
         "2026-12-21": {
-          "venta_neta": 99335.32,
-          "cr_neto": 0.004557,
-          "ticket_neto": 666.68
+          "venta_neta": 100334.32,
+          "cr_neto": 0.004587,
+          "ticket_neto": 668.9
         },
         "2026-12-22": {
-          "venta_neta": 116287.43,
-          "cr_neto": 0.005584,
-          "ticket_neto": 672.18
+          "venta_neta": 135165.16,
+          "cr_neto": 0.006035,
+          "ticket_neto": 722.81
+        },
+        "2026-12-23": {
+          "venta_neta": 65847.69,
+          "cr_neto": 0.003636,
+          "ticket_neto": 522.6
+        },
+        "2026-12-24": {
+          "venta_neta": 88473.4,
+          "cr_neto": 0.003946,
+          "ticket_neto": 867.39
+        },
+        "2026-12-25": {
+          "venta_neta": 84951.84,
+          "cr_neto": 0.004019,
+          "ticket_neto": 779.37
+        },
+        "2026-12-26": {
+          "venta_neta": 113643.23,
+          "cr_neto": 0.004445,
+          "ticket_neto": 817.58
+        },
+        "2026-12-27": {
+          "venta_neta": 63146.04,
+          "cr_neto": 0.00321,
+          "ticket_neto": 607.17
         }
       }
     },
     "LA CURACAO": {
       "por_dia": {
-        "2026-10-28": {
-          "venta_neta": 47888.86,
-          "cr_neto": 0.004873,
-          "ticket_neto": 576.97
-        },
         "2026-10-29": {
           "venta_neta": 63150.13,
           "cr_neto": 0.00636,
@@ -546,9 +561,9 @@
           "ticket_neto": 764.35
         },
         "2026-12-18": {
-          "venta_neta": 146198.12,
-          "cr_neto": 0.007805,
-          "ticket_neto": 584.79
+          "venta_neta": 146797.12,
+          "cr_neto": 0.007836,
+          "ticket_neto": 584.85
         },
         "2026-12-19": {
           "venta_neta": 143611.71,
@@ -566,9 +581,34 @@
           "ticket_neto": 738.1
         },
         "2026-12-22": {
-          "venta_neta": 170659.57,
-          "cr_neto": 0.006073,
-          "ticket_neto": 685.38
+          "venta_neta": 194167.18,
+          "cr_neto": 0.006634,
+          "ticket_neto": 713.85
+        },
+        "2026-12-23": {
+          "venta_neta": 149045.65,
+          "cr_neto": 0.00503,
+          "ticket_neto": 748.97
+        },
+        "2026-12-24": {
+          "venta_neta": 84730.39,
+          "cr_neto": 0.004303,
+          "ticket_neto": 646.8
+        },
+        "2026-12-25": {
+          "venta_neta": 124581.04,
+          "cr_neto": 0.005062,
+          "ticket_neto": 798.6
+        },
+        "2026-12-26": {
+          "venta_neta": 140508.1,
+          "cr_neto": 0.004612,
+          "ticket_neto": 812.19
+        },
+        "2026-12-27": {
+          "venta_neta": 131182.52,
+          "cr_neto": 0.005201,
+          "ticket_neto": 676.2
         }
       }
     }
